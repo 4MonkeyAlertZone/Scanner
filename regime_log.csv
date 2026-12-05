@@ -52,3 +52,4 @@ date,state,btc,above_200d,above_50d,oi_warning_14d
 2026-11-30,OUT,59607.94,False,False,False
 2026-12-01,OUT,59696.95,False,False,False
 2026-12-03,OUT,52857.92,False,False,False
+2026-12-04,OUT,45499.68,False,False,True
