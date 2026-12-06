@@ -1,14 +1,14 @@
-GATE PAPER BOT  data to 2026-12-04  signal OUT since the 2026-10-22 close  (43 days)  |  paper accounts started 2026-10-30 (35 days)
+GATE PAPER BOT  data to 2026-12-05  signal OUT since the 2026-10-22 close  (44 days)  |  paper accounts started 2026-10-30 (36 days)
 
-BTC 45,500   200-day 71,086 (-36.0%)   50-day 70,695 (-35.6%)
-To flip IN: a close above 71,086 (+56.2% from here, using today's averages).
+BTC 43,085   200-day 70,918 (-39.2%)   50-day 69,925 (-38.4%)
+To flip IN: a close above 70,918 (+64.6% from here, using today's averages).
 Position now: FLAT. Calendar short window: closed; next opens 2029-10-20 (estimate).
 
 account                     equity x  worst DD%  buy&hold x
-BTC when IN                    1.000        0.0       0.588
-ETH when IN                    1.000        0.0       0.630
-50/50 BTC+ETH when IN          1.000        0.0       0.610
-BTC gate + window short        1.011       -1.4       0.760
+BTC when IN                    1.000        0.0       0.557
+ETH when IN                    1.000        0.0       0.592
+50/50 BTC+ETH when IN          1.000        0.0       0.575
+BTC gate + window short        1.011       -1.4       0.720
 The short account started 2026-11-24; it is long when IN, short only while the gate is OUT and the calendar window is open, otherwise cash (cash earns 0 here, borrow 0.02%/day on the short).
 Note: the OUT signal came before the paper accounts began on 2026-10-30, so the accounts started in the OUT state and have not traded yet.
 
