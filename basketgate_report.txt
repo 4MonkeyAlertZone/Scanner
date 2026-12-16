@@ -1,10 +1,10 @@
-BTC-GATED BASKET PAPER TEST  data to 2026-12-14 (completed daily candles)   started 2026-10-18   universe 69 coins
+BTC-GATED BASKET PAPER TEST  data to 2026-12-15 (completed daily candles)   started 2026-10-18   universe 70 coins
 BTC BELOW its 200-day average -> cash. Rule: top-10 coins by market size order, equal weight, refreshed every 30 days; cash while BTC is below its 200-day average.
-Paper account (1000 start, 0.1% per side): 821 (-17.9%)   |   same basket WITHOUT the BTC switch: 591 (-40.9%)   |   BTC held: 557 (-44.3%)
+Paper account (1000 start, 0.1% per side): 821 (-17.9%)   |   same basket WITHOUT the BTC switch: 589 (-41.1%)   |   BTC held: 539 (-46.1%)
 
 HOLDING: cash
 
-OI WARNING VARIANTS (OI data to 2026-12-14; cash 7 days after a warning, on top of the BTC switch):
+OI WARNING VARIANTS (OI data to 2026-12-15; cash 7 days after a warning, on top of the BTC switch):
   A: OI up 15%+ in 30 days       account 821 (-17.9%)   in cash   warning today: no   warning days since start: 4 (last 2026-12-08)
   B: OI at a new 180-day high    account 821 (-17.9%)   in cash   warning today: no   warning days since start: 1 (last 2026-12-04)
 
