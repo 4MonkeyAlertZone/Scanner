@@ -1,13 +1,13 @@
-STOCKS REGIME  data to 2026-12-14  state OUT  light RED
-S&P 500 6,985: -5.3% vs 200-day (7,375), -6.8% vs 50-day (7,495). Re-enter on a close above 7,522 (+7.7%).
-Sector funds, 12m / 6m return: XLE +30%/+6%; XLV +18%/+18%; XLP +16%/+6%; XLB +11%/-6%; XLK +4%/-20%; XLI +4%/-9%; XLU +1%/-4%; XLF -1%/+1%; XLY -3%/-2%
+STOCKS REGIME  data to 2026-12-16  state OUT  light RED
+S&P 500 6,974: -5.4% vs 200-day (7,375), -6.5% vs 50-day (7,460). Re-enter on a close above 7,523 (+7.9%).
+Sector funds, 12m / 6m return: XLE +30%/+6%; XLV +15%/+18%; XLP +13%/+6%; XLB +8%/-7%; XLK +7%/-18%; XLI +3%/-11%; XLU -0%/-4%; XLF -2%/-2%; XLY -6%/-1%
 
-SILENT PAPER TEST since 2026-10-21 (37 days; percent change, cash earns T-bill rate):
+SILENT PAPER TEST since 2026-10-21 (39 days; percent change, cash earns T-bill rate):
   Nasdaq-100 + regime             -11.0%
   Top-3 sectors (12m) + regime     -7.3%
   S&P 500 + regime                 -7.4%
-  Nasdaq-100 buy and hold         -13.1%
-  S&P 500 buy and hold            -10.1%
+  Nasdaq-100 buy and hold         -12.1%
+  S&P 500 buy and hold            -10.2%
   Trend sleeve: 12 ETFs            -5.4%
   Trend sleeve: 12 ETFs + BTC/ETH   -5.9%
   Portfolio 40/40/20 (core/trend/crypto)   -8.3%
