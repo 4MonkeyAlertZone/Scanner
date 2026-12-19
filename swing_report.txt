@@ -1,9 +1,9 @@
-SWING SCANNER  data to 2026-12-17  BTC regime OUT (live regime)  scanned 70 coins (29 without enough history)
+SWING SCANNER  data to 2026-12-18  BTC regime OUT (live regime)  scanned 70 coins (29 without enough history)
 
 Signals today: 0
 
 Open paper trades (1):
-  STRK     since 2026-12-14  entry 0.04324  now -2.0%  silent (BTC OUT)
+  STRK     since 2026-12-14  entry 0.04324  now -3.3%  silent (BTC OUT)
 
 ALERTED (BTC IN): 0 signals, 0 closed
 
