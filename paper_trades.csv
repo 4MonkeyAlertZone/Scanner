@@ -4464,3 +4464,5 @@ id,token,market,side,verdict,score,open_epoch,open_time,entry,stop,target,status
 4463,NSC,stock,long,BUY SIGNAL,3,1798214314,25 Dec 15:58,332.45001,320.29,345.33333,open,,,,,,,,,
 4464,PEP,stock,long,IN ZONE,5,1798214314,25 Dec 15:58,141.92999,139.84678,145.834,open,,,,,,,,,
 4465,SPG,stock,long,IN ZONE,3,1798214314,25 Dec 15:58,223.62,221.2435,229.085,open,,,,,,,,,
+4466,BTT,crypto,long,IN ZONE,3,1798233084,25 Dec 21:11,3.97e-07,3.9288786e-07,,open,,,,,,,,,
+4467,APT,crypto,long,IN ZONE,4,1798233084,25 Dec 21:11,0.3511,0.340325,0.360425,open,,,,,,,,,
