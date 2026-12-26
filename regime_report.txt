@@ -1,5 +1,5 @@
-ALT REGIME  data to 2026-12-24: OUT
-BTC 49,208  200d avg 68,566 (below)  50d avg 57,195 (below)
+ALT REGIME  data to 2026-12-25: OUT
+BTC 49,899  200d avg 68,500 (below)  50d avg 56,670 (below)
 OI warning in last 14d: no
 Why OUT: BTC below its 200-day average; BTC below its 50-day average
 Signal from the daily close; rule-based prompt, not advice.
