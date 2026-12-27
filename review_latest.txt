@@ -1,28 +1,28 @@
-Paper review 20 Dec 2026. R = profit in units of risk. Judge a rule only once it has about 30 closed legs.
+Paper review 27 Dec 2026. R = profit in units of risk. Judge a rule only once it has about 30 closed legs.
 
 CROSS A: 6 legs opened, 6 closed, 0 open, average -1.11R, win rate 0%
     TP1: 2 closed, average -1.11R, hit target 0%
     TP2: 2 closed, average -1.11R, hit target 0%
     TP3: 2 closed, average -1.11R, hit target 0%
-CROSS B: 18 legs opened, 18 closed, 0 open, average -1.09R, win rate 0%
-    TP1: 6 closed, average -1.09R, hit target 0%
+CROSS B: 33 legs opened, 19 closed, 14 open, average -0.98R, win rate 5%
+    TP1: 7 closed, average -0.79R, hit target 14%
     TP2: 6 closed, average -1.09R, hit target 0%
     TP3: 6 closed, average -1.09R, hit target 0%
-CROSS C: 90 legs opened, 82 closed, 8 open, average -1.42R, win rate 15%
-    TP1: 29 closed, average -1.14R, hit target 31%
-    TP2: 27 closed, average -1.40R, hit target 11%
-    TP3: 26 closed, average -1.77R, hit target 0%
+CROSS C: 105 legs opened, 91 closed, 14 open, average -1.15R, win rate 23%
+    TP1: 31 closed, average -1.02R, hit target 32%
+    TP2: 30 closed, average -1.15R, hit target 13%
+    TP3: 30 closed, average -1.29R, hit target 7%
 RECLAIM A: 54 legs opened, 54 closed, 0 open, average -0.85R, win rate 11%
     TP1: 18 closed, average -0.85R, hit target 0%
     TP2: 18 closed, average -0.85R, hit target 0%
     TP3: 18 closed, average -0.85R, hit target 0%
-RECLAIM B: 159 legs opened, 150 closed, 9 open, average -1.07R, win rate 2%
-    TP1: 50 closed, average -1.07R, hit target 0%
-    TP2: 50 closed, average -1.07R, hit target 0%
-    TP3: 50 closed, average -1.07R, hit target 0%
-RECLAIM C: 477 legs opened, 403 closed, 74 open, average -0.89R, win rate 10%
-    TP1: 139 closed, average -0.81R, hit target 12%
-    TP2: 133 closed, average -0.89R, hit target 5%
-    TP3: 131 closed, average -0.96R, hit target 2%
+RECLAIM B: 201 legs opened, 166 closed, 35 open, average -0.92R, win rate 10%
+    TP1: 57 closed, average -0.89R, hit target 7%
+    TP2: 55 closed, average -0.92R, hit target 4%
+    TP3: 54 closed, average -0.95R, hit target 2%
+RECLAIM C: 504 legs opened, 481 closed, 23 open, average -0.73R, win rate 17%
+    TP1: 162 closed, average -0.70R, hit target 14%
+    TP2: 160 closed, average -0.72R, hit target 5%
+    TP3: 159 closed, average -0.76R, hit target 2%
 
 Backtest expectation: about +0.1R to +0.15R per trade for RECLAIM A; B slightly lower; C close to zero. Small samples swing wildly, so do not act on a handful of trades.
