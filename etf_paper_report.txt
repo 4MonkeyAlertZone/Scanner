@@ -1,12 +1,12 @@
-ETF-FLOW FORWARD PAPER TRACK  data to 2026-12-27  accounts started 2026-11-15 (42 days)  |  BTC 49,277  200-day 68,377  50-day 55,609
+ETF-FLOW FORWARD PAPER TRACK  data to 2026-12-28  accounts started 2026-11-15 (43 days)  |  BTC 49,028  200-day 68,304  50-day 55,093
 
 account                    state  equity x  worst DD%  changes
 plain 200/50 gate            OUT     1.000        0.0        0
-boost, flow W=5               IN     0.923       -8.9        3
+boost, flow W=5               IN     0.919       -9.3        3
 boost, flow W=10 (main)      OUT     1.000        0.0        0
 boost, flow W=20             OUT     1.000        0.0        0
-buy&hold BTC                         0.754
+buy&hold BTC                         0.750
 
-Latest net flow over the last 5 sessions +20m, 10 sessions -1,092m, 20 sessions -2,512m (last session 2026-12-24).
+Latest net flow over the last 5 sessions +155m, 10 sessions -747m, 20 sessions -1,975m (last session 2026-12-28).
 Hypothesis declared 16 Nov 2026: boost (gate OR flow>0) with W=10 beats the plain gate; W=5 and W=20 are neighbours. Lab 47 did not pass its own rule, so this is a forward test only.
 Judge on 16 May 2027 or at the start of the next bear market, whichever is first; before that the numbers mean nothing. Paper only. Not financial advice.
