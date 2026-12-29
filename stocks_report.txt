@@ -1,17 +1,17 @@
-STOCKS REGIME  data to 2026-12-24  state OUT  light RED
-S&P 500 7,431: +0.5% vs 200-day (7,391), +0.3% vs 50-day (7,406). Re-enter on a close above 7,539 (+1.5%).
-Sector funds, 12m / 6m return: XLE +43%/+17%; XLV +19%/+14%; XLP +18%/+7%; XLK +15%/-7%; XLB +11%/-2%; XLI +9%/-6%; XLU +6%/-4%; XLF +3%/+6%; XLY -2%/+5%
+STOCKS REGIME  data to 2026-12-28  state OUT  light RED
+S&P 500 7,419: +0.3% vs 200-day (7,395), +0.3% vs 50-day (7,399). Re-enter on a close above 7,543 (+1.7%).
+Sector funds, 12m / 6m return: XLE +44%/+18%; XLV +18%/+14%; XLP +18%/+8%; XLK +15%/-10%; XLB +11%/-0%; XLI +9%/-7%; XLU +5%/-4%; XLF +2%/+5%; XLY -3%/+2%
 
-SILENT PAPER TEST since 2026-10-21 (45 days; percent change, cash earns T-bill rate):
+SILENT PAPER TEST since 2026-10-21 (46 days; percent change, cash earns T-bill rate):
   Nasdaq-100 + regime             -10.9%
   Top-3 sectors (12m) + regime     -7.2%
   S&P 500 + regime                 -7.3%
-  Nasdaq-100 buy and hold          -6.2%
-  S&P 500 buy and hold             -4.3%
-  Trend sleeve: 12 ETFs            -4.7%
+  Nasdaq-100 buy and hold          -6.5%
+  S&P 500 buy and hold             -4.5%
+  Trend sleeve: 12 ETFs            -4.6%
   Trend sleeve: 12 ETFs + BTC/ETH   -5.2%
   Portfolio 40/40/20 (core/trend/crypto)   -7.9%
-  Portfolio 50/30/20 (core/trend/crypto)   -8.6%
+  Portfolio 50/30/20 (core/trend/crypto)   -8.5%
 
 Trend sleeve: 12 ETFs holds now: VNQ 12%, SPY 9%, XLE 7%; cash 72%
 Trend sleeve: 12 ETFs + BTC/ETH holds now: VNQ 11%, SPY 8%, XLE 7%; cash 74%
