@@ -1,39 +1,39 @@
 # Signal performance report
-Generated 01 Jan 2027 11:42. Times are Europe/London.
+Generated 02 Jan 2027 07:10. Times are Europe/London.
 
 Method: every alert that passed your filters is an imagined $100 trade. Longs are bought at the alert price and sold at the target (nearest resistance), the stop, or after the time limit (14 days; 7 days for CROSS and RECLAIM trend trades, a paper-only test). Costs 0.2% per trade. Prices are checked every ~5 minutes, so real fills can be worse, especially for stops.
 
 ## Summary
 
-All trades: 4489 trades, 33% won, avg -1.97%, total -8845$, avg hold 4.4d
-Longs: 4489 trades, 33% won, avg -1.97%, total -8845$, avg hold 4.4d
+All trades: 4624 trades, 33% won, avg -2.04%, total -9448$, avg hold 4.4d
+Longs: 4624 trades, 33% won, avg -2.04%, total -9448$, avg hold 4.4d
 Shorts: none yet
-Crypto: 2378 trades, 24% won, avg -3.19%, total -7589$, avg hold 2.3d
-Stocks: 2111 trades, 44% won, avg -0.60%, total -1256$, avg hold 6.7d
+Crypto: 2481 trades, 23% won, avg -3.31%, total -8211$, avg hold 2.2d
+Stocks: 2143 trades, 44% won, avg -0.58%, total -1237$, avg hold 6.8d
 
 ## By signal type
 
-BUY SIGNAL: 1627 trades, 39% won, avg -1.39%, total -2267$, avg hold 5.1d
-CROSS A TP1: 2 trades, 0% won, avg -10.60%, total -21$, avg hold 18h
-CROSS A TP2: 2 trades, 0% won, avg -10.60%, total -21$, avg hold 18h
-CROSS A TP3: 2 trades, 0% won, avg -10.60%, total -21$, avg hold 18h
-CROSS B TP1: 9 trades, 11% won, avg -6.08%, total -55$, avg hold 42h
-CROSS B TP2: 9 trades, 11% won, avg -4.73%, total -43$, avg hold 2.3d
-CROSS B TP3: 9 trades, 11% won, avg -3.80%, total -34$, avg hold 2.3d
-CROSS C TP1: 33 trades, 27% won, avg -2.56%, total -85$, avg hold 2.8d
-CROSS C TP2: 33 trades, 21% won, avg -2.81%, total -93$, avg hold 3.7d
-CROSS C TP3: 33 trades, 21% won, avg -2.02%, total -67$, avg hold 4.0d
-IN ZONE: 855 trades, 33% won, avg -1.16%, total -994$, avg hold 3.7d
-IN ZONE - WAIT: 1122 trades, 39% won, avg -0.68%, total -765$, avg hold 4.3d
-RECLAIM A TP1: 18 trades, 11% won, avg -7.57%, total -136$, avg hold 3.6d
-RECLAIM A TP2: 18 trades, 11% won, avg -7.57%, total -136$, avg hold 3.6d
-RECLAIM A TP3: 18 trades, 11% won, avg -7.57%, total -136$, avg hold 3.6d
-RECLAIM B TP1: 67 trades, 13% won, avg -6.35%, total -425$, avg hold 2.9d
-RECLAIM B TP2: 66 trades, 12% won, avg -6.27%, total -414$, avg hold 3.1d
-RECLAIM B TP3: 65 trades, 11% won, avg -6.48%, total -421$, avg hold 3.1d
-RECLAIM C TP1: 168 trades, 20% won, avg -5.29%, total -889$, avg hold 4.0d
-RECLAIM C TP2: 167 trades, 17% won, avg -5.41%, total -904$, avg hold 4.3d
-RECLAIM C TP3: 166 trades, 16% won, avg -5.54%, total -919$, avg hold 4.5d
+BUY SIGNAL: 1653 trades, 38% won, avg -1.43%, total -2359$, avg hold 5.1d
+CROSS A TP1: 4 trades, 0% won, avg -7.30%, total -29$, avg hold 28h
+CROSS A TP2: 4 trades, 0% won, avg -7.30%, total -29$, avg hold 28h
+CROSS A TP3: 4 trades, 0% won, avg -7.30%, total -29$, avg hold 28h
+CROSS B TP1: 11 trades, 9% won, avg -5.70%, total -63$, avg hold 41h
+CROSS B TP2: 11 trades, 9% won, avg -4.60%, total -51$, avg hold 2.2d
+CROSS B TP3: 11 trades, 9% won, avg -3.84%, total -42$, avg hold 2.2d
+CROSS C TP1: 35 trades, 26% won, avg -2.65%, total -93$, avg hold 2.8d
+CROSS C TP2: 35 trades, 20% won, avg -2.88%, total -101$, avg hold 3.6d
+CROSS C TP3: 35 trades, 20% won, avg -2.13%, total -75$, avg hold 3.8d
+IN ZONE: 871 trades, 33% won, avg -1.16%, total -1008$, avg hold 3.8d
+IN ZONE - WAIT: 1149 trades, 39% won, avg -0.72%, total -832$, avg hold 4.4d
+RECLAIM A TP1: 24 trades, 8% won, avg -7.69%, total -185$, avg hold 3.1d
+RECLAIM A TP2: 24 trades, 8% won, avg -7.69%, total -185$, avg hold 3.1d
+RECLAIM A TP3: 24 trades, 8% won, avg -7.69%, total -185$, avg hold 3.1d
+RECLAIM B TP1: 72 trades, 12% won, avg -6.39%, total -460$, avg hold 2.8d
+RECLAIM B TP2: 71 trades, 11% won, avg -6.33%, total -449$, avg hold 3.0d
+RECLAIM B TP3: 70 trades, 10% won, avg -6.52%, total -457$, avg hold 3.0d
+RECLAIM C TP1: 173 trades, 20% won, avg -5.34%, total -924$, avg hold 3.9d
+RECLAIM C TP2: 172 trades, 17% won, avg -5.46%, total -939$, avg hold 4.3d
+RECLAIM C TP3: 171 trades, 15% won, avg -5.58%, total -954$, avg hold 4.4d
 
 ## By token (closed trades)
 
@@ -66,21 +66,22 @@ LUV: 7 trades, 57% won, avg +1.86%, total +13$, avg hold 6.1d
 MO: 4 trades, 100% won, avg +3.16%, total +13$, avg hold 14.1d
 CMCSA: 4 trades, 75% won, avg +3.15%, total +13$, avg hold 6.0d
 VMC: 7 trades, 86% won, avg +1.74%, total +12$, avg hold 4.6d
-FTV: 3 trades, 100% won, avg +4.04%, total +12$, avg hold 6.4d
 EL: 5 trades, 80% won, avg +2.41%, total +12$, avg hold 5.0d
 GDDY: 2 trades, 100% won, avg +6.00%, total +12$, avg hold 15.4d
+FTV: 4 trades, 75% won, avg +2.94%, total +12$, avg hold 8.5d
 APO: 8 trades, 62% won, avg +1.39%, total +11$, avg hold 4.1d
 IQV: 2 trades, 100% won, avg +5.48%, total +11$, avg hold 13.9d
 KKR: 6 trades, 67% won, avg +1.82%, total +11$, avg hold 9.0d
 VTRS: 1 trade, 100% won, avg +10.84%, total +11$, avg hold 14.0d
-DDOG: 2 trades, 50% won, avg +5.36%, total +11$, avg hold 8.0d
+DDOG: 3 trades, 33% won, avg +3.44%, total +10$, avg hold 10.3d
 RCL: 3 trades, 100% won, avg +3.35%, total +10$, avg hold 2.9d
 VVV: 27 trades, 48% won, avg +0.37%, total +10$, avg hold 33h
 BALL: 3 trades, 100% won, avg +3.31%, total +10$, avg hold 5.6d
 VRSK: 8 trades, 75% won, avg +1.24%, total +10$, avg hold 5.4d
 DRI: 3 trades, 100% won, avg +3.28%, total +10$, avg hold 10.7d
 AJG: 5 trades, 80% won, avg +1.96%, total +10$, avg hold 6.0d
-ROP: 2 trades, 100% won, avg +4.86%, total +10$, avg hold 4.5d
+ROP: 3 trades, 67% won, avg +3.08%, total +9$, avg hold 7.7d
+GEN: 6 trades, 50% won, avg +1.53%, total +9$, avg hold 7.2d
 ACGL: 2 trades, 100% won, avg +4.50%, total +9$, avg hold 10.5d
 EVRG: 5 trades, 80% won, avg +1.74%, total +9$, avg hold 3.8d
 AKAM: 5 trades, 60% won, avg +1.72%, total +9$, avg hold 6.3d
@@ -99,6 +100,7 @@ UPS: 4 trades, 75% won, avg +1.93%, total +8$, avg hold 5.7d
 IBM: 6 trades, 67% won, avg +1.28%, total +8$, avg hold 7.0d
 RVTY: 1 trade, 100% won, avg +7.50%, total +8$, avg hold 14.8d
 MAS: 6 trades, 83% won, avg +1.21%, total +7$, avg hold 8.2d
+SPGI: 4 trades, 75% won, avg +1.81%, total +7$, avg hold 12.5d
 PYPL: 6 trades, 67% won, avg +1.20%, total +7$, avg hold 7.1d
 RTX: 5 trades, 60% won, avg +1.42%, total +7$, avg hold 9.6d
 REGN: 2 trades, 100% won, avg +3.51%, total +7$, avg hold 5.0d
@@ -143,7 +145,6 @@ ABBV: 1 trade, 100% won, avg +4.71%, total +5$, avg hold 14.1d
 JBL: 4 trades, 50% won, avg +1.16%, total +5$, avg hold 6.0d
 CME: 1 trade, 100% won, avg +4.65%, total +5$, avg hold 14.0d
 BAX: 4 trades, 50% won, avg +1.16%, total +5$, avg hold 5.7d
-SPGI: 3 trades, 67% won, avg +1.48%, total +4$, avg hold 11.7d
 ICE: 5 trades, 60% won, avg +0.88%, total +4$, avg hold 6.7d
 NCLH: 6 trades, 33% won, avg +0.72%, total +4$, avg hold 3.8d
 ORLY: 6 trades, 67% won, avg +0.72%, total +4$, avg hold 6.7d
@@ -153,10 +154,10 @@ CASY: 1 trade, 100% won, avg +4.20%, total +4$, avg hold 7.8d
 MLM: 4 trades, 50% won, avg +1.04%, total +4$, avg hold 9.2d
 F: 1 trade, 100% won, avg +3.95%, total +4$, avg hold 6.0d
 ECL: 2 trades, 100% won, avg +1.96%, total +4$, avg hold 9.1d
-TRX: 14 trades, 57% won, avg +0.27%, total +4$, avg hold 4.8d
 ZBH: 5 trades, 60% won, avg +0.75%, total +4$, avg hold 5.6d
 PSA: 7 trades, 57% won, avg +0.53%, total +4$, avg hold 6.2d
 MA: 1 trade, 100% won, avg +3.70%, total +4$, avg hold 14.0d
+CINF: 2 trades, 100% won, avg +1.84%, total +4$, avg hold 10.0d
 BXP: 5 trades, 60% won, avg +0.73%, total +4$, avg hold 6.1d
 TRMB: 6 trades, 67% won, avg +0.59%, total +4$, avg hold 7.1d
 HON: 6 trades, 67% won, avg +0.56%, total +3$, avg hold 9.3d
@@ -167,7 +168,6 @@ AIZ: 1 trade, 100% won, avg +3.25%, total +3$, avg hold 14.0d
 ARES: 5 trades, 40% won, avg +0.64%, total +3$, avg hold 11.9d
 BBY: 1 trade, 100% won, avg +3.08%, total +3$, avg hold 14.1d
 URI: 4 trades, 50% won, avg +0.75%, total +3$, avg hold 4.2d
-KIM: 4 trades, 50% won, avg +0.73%, total +3$, avg hold 3.3d
 COR: 2 trades, 100% won, avg +1.40%, total +3$, avg hold 5.5d
 XMR: 11 trades, 55% won, avg +0.25%, total +3$, avg hold 3.6d
 UDR: 6 trades, 67% won, avg +0.45%, total +3$, avg hold 6.3d
@@ -188,6 +188,7 @@ DIS: 4 trades, 50% won, avg +0.56%, total +2$, avg hold 7.1d
 CPAY: 1 trade, 100% won, avg +2.21%, total +2$, avg hold 2.1d
 STLD: 2 trades, 50% won, avg +1.09%, total +2$, avg hold 8.0d
 LYV: 4 trades, 75% won, avg +0.54%, total +2$, avg hold 10.8d
+ROL: 2 trades, 50% won, avg +1.05%, total +2$, avg hold 13.9d
 ALGN: 6 trades, 50% won, avg +0.35%, total +2$, avg hold 5.3d
 HST: 2 trades, 50% won, avg +1.03%, total +2$, avg hold 11.1d
 ATO: 5 trades, 60% won, avg +0.41%, total +2$, avg hold 9.2d
@@ -204,25 +205,27 @@ WMT: 4 trades, 75% won, avg +0.41%, total +2$, avg hold 5.9d
 DTE: 6 trades, 67% won, avg +0.27%, total +2$, avg hold 6.5d
 MS: 2 trades, 50% won, avg +0.80%, total +2$, avg hold 3.1d
 XEL: 4 trades, 50% won, avg +0.39%, total +2$, avg hold 9.8d
-GEN: 5 trades, 40% won, avg +0.30%, total +1$, avg hold 5.8d
-CINF: 1 trade, 100% won, avg +1.44%, total +1$, avg hold 5.0d
+ALL: 1 trade, 100% won, avg +1.46%, total +1$, avg hold 14.2d
 JNJ: 4 trades, 50% won, avg +0.35%, total +1$, avg hold 7.7d
 DHI: 7 trades, 43% won, avg +0.20%, total +1$, avg hold 7.3d
-CSGP: 6 trades, 50% won, avg +0.23%, total +1$, avg hold 5.5d
 DAL: 2 trades, 50% won, avg +0.66%, total +1$, avg hold 6.0d
 TSCO: 5 trades, 40% won, avg +0.22%, total +1$, avg hold 6.9d
 ALLE: 4 trades, 50% won, avg +0.27%, total +1$, avg hold 5.0d
 MSCI: 5 trades, 60% won, avg +0.21%, total +1$, avg hold 8.6d
 EXPD: 1 trade, 100% won, avg +0.98%, total +1$, avg hold 14.2d
+CHRW: 4 trades, 50% won, avg +0.24%, total +1$, avg hold 8.7d
 RSG: 3 trades, 67% won, avg +0.28%, total +1$, avg hold 8.7d
 D: 7 trades, 57% won, avg +0.11%, total +1$, avg hold 4.4d
+CSGP: 7 trades, 43% won, avg +0.10%, total +1$, avg hold 6.7d
 ETR: 6 trades, 67% won, avg +0.11%, total +1$, avg hold 8.1d
 AMT: 4 trades, 50% won, avg +0.16%, total +1$, avg hold 9.0d
 PEP: 6 trades, 50% won, avg +0.08%, total +0$, avg hold 7.5d
 PRU: 4 trades, 50% won, avg +0.12%, total +0$, avg hold 9.2d
 OTIS: 4 trades, 50% won, avg +0.11%, total +0$, avg hold 6.8d
 TKO: 6 trades, 50% won, avg +0.07%, total +0$, avg hold 3.4d
+KIM: 5 trades, 40% won, avg +0.06%, total +0$, avg hold 4.1d
 KO: 1 trade, 100% won, avg +0.28%, total +0$, avg hold 14.1d
+LVS: 1 trade, 100% won, avg +0.26%, total +0$, avg hold 15.0d
 STE: 4 trades, 50% won, avg +0.06%, total +0$, avg hold 10.0d
 CL: 5 trades, 80% won, avg +0.04%, total +0$, avg hold 5.6d
 STZ: 7 trades, 43% won, avg +0.03%, total +0$, avg hold 3.7d
@@ -235,6 +238,7 @@ WM: 6 trades, 67% won, avg +0.02%, total +0$, avg hold 6.8d
 AVGO: 4 trades, 50% won, avg +0.03%, total +0$, avg hold 9.1d
 TXT: 7 trades, 43% won, avg +0.01%, total +0$, avg hold 6.9d
 WELL: 4 trades, 75% won, avg -0.02%, total -0$, avg hold 6.0d
+GEHC: 6 trades, 67% won, avg -0.02%, total -0$, avg hold 10.1d
 TECH: 3 trades, 33% won, avg -0.12%, total -0$, avg hold 15.1d
 USDF: 4 trades, 0% won, avg -0.12%, total -0$, avg hold 8.8d
 GE: 6 trades, 50% won, avg -0.09%, total -1$, avg hold 4.0d
@@ -243,7 +247,6 @@ TROW: 7 trades, 43% won, avg -0.11%, total -1$, avg hold 7.9d
 PTC: 3 trades, 0% won, avg -0.25%, total -1$, avg hold 15.7d
 BR: 1 trade, 0% won, avg -0.76%, total -1$, avg hold 14.1d
 IR: 8 trades, 38% won, avg -0.10%, total -1$, avg hold 6.7d
-GEHC: 5 trades, 60% won, avg -0.16%, total -1$, avg hold 9.2d
 CTAS: 6 trades, 67% won, avg -0.15%, total -1$, avg hold 6.9d
 GRASS: 19 trades, 37% won, avg -0.05%, total -1$, avg hold 23h
 FERG: 3 trades, 33% won, avg -0.33%, total -1$, avg hold 4.0d
@@ -272,11 +275,10 @@ FAST: 3 trades, 33% won, avg -0.72%, total -2$, avg hold 11.4d
 HBAN: 4 trades, 50% won, avg -0.55%, total -2$, avg hold 11.0d
 PCAR: 5 trades, 40% won, avg -0.46%, total -2$, avg hold 5.3d
 WST: 1 trade, 0% won, avg -2.33%, total -2$, avg hold 7.0d
-ROL: 1 trade, 0% won, avg -2.56%, total -3$, avg hold 12.8d
 CDW: 5 trades, 40% won, avg -0.51%, total -3$, avg hold 5.0d
-KITE: 9 trades, 33% won, avg -0.29%, total -3$, avg hold 40h
 VEEV: 3 trades, 33% won, avg -0.88%, total -3$, avg hold 14.0d
 DOV: 5 trades, 40% won, avg -0.53%, total -3$, avg hold 9.1d
+FDX: 7 trades, 57% won, avg -0.38%, total -3$, avg hold 8.4d
 SRE: 6 trades, 33% won, avg -0.45%, total -3$, avg hold 9.4d
 NDSN: 1 trade, 0% won, avg -2.74%, total -3$, avg hold 5.9d
 MAR: 1 trade, 0% won, avg -2.76%, total -3$, avg hold 45h
@@ -286,8 +288,6 @@ ILMN: 1 trade, 0% won, avg -2.88%, total -3$, avg hold 14.0d
 TDG: 6 trades, 33% won, avg -0.48%, total -3$, avg hold 4.5d
 PFG: 3 trades, 33% won, avg -0.98%, total -3$, avg hold 9.1d
 SO: 5 trades, 40% won, avg -0.59%, total -3$, avg hold 10.1d
-ESS: 6 trades, 50% won, avg -0.50%, total -3$, avg hold 8.7d
-CHRW: 3 trades, 33% won, avg -1.00%, total -3$, avg hold 6.6d
 MCD: 4 trades, 25% won, avg -0.76%, total -3$, avg hold 2.9d
 JKHY: 5 trades, 60% won, avg -0.62%, total -3$, avg hold 9.8d
 BTT: 13 trades, 54% won, avg -0.25%, total -3$, avg hold 2.6d
@@ -307,6 +307,7 @@ APTV: 3 trades, 33% won, avg -1.25%, total -4$, avg hold 3.5d
 SYY: 5 trades, 60% won, avg -0.77%, total -4$, avg hold 10.0d
 AFL: 2 trades, 50% won, avg -1.94%, total -4$, avg hold 9.9d
 CI: 4 trades, 50% won, avg -0.98%, total -4$, avg hold 9.2d
+KHC: 8 trades, 50% won, avg -0.49%, total -4$, avg hold 6.0d
 WRB: 5 trades, 40% won, avg -0.79%, total -4$, avg hold 8.4d
 RKT: 2 trades, 50% won, avg -2.04%, total -4$, avg hold 8.0d
 MGM: 6 trades, 33% won, avg -0.68%, total -4$, avg hold 5.9d
@@ -315,18 +316,15 @@ CCI: 4 trades, 50% won, avg -1.05%, total -4$, avg hold 5.5d
 DASH: 7 trades, 43% won, avg -0.61%, total -4$, avg hold 7.9d
 IT: 5 trades, 40% won, avg -0.87%, total -4$, avg hold 2.6d
 ZTS: 8 trades, 38% won, avg -0.55%, total -4$, avg hold 6.6d
-FDX: 6 trades, 50% won, avg -0.74%, total -4$, avg hold 7.5d
 NFLX: 2 trades, 0% won, avg -2.25%, total -4$, avg hold 38h
 U: 19 trades, 5% won, avg -0.24%, total -5$, avg hold 8.1d
 MAA: 2 trades, 0% won, avg -2.26%, total -5$, avg hold 6.0d
 O: 4 trades, 25% won, avg -1.14%, total -5$, avg hold 3.1d
 CPRT: 5 trades, 40% won, avg -0.91%, total -5$, avg hold 5.9d
-BNY: 1 trade, 0% won, avg -4.67%, total -5$, avg hold 5.8d
 PNR: 3 trades, 33% won, avg -1.57%, total -5$, avg hold 5.6d
 LIN: 6 trades, 50% won, avg -0.80%, total -5$, avg hold 7.2d
 YUM: 9 trades, 33% won, avg -0.53%, total -5$, avg hold 5.8d
 ULTA: 1 trade, 0% won, avg -4.84%, total -5$, avg hold 13.0d
-ITW: 5 trades, 40% won, avg -0.97%, total -5$, avg hold 7.7d
 HUBB: 6 trades, 33% won, avg -0.82%, total -5$, avg hold 5.1d
 MDLZ: 5 trades, 40% won, avg -0.99%, total -5$, avg hold 9.5d
 VRSN: 4 trades, 50% won, avg -1.24%, total -5$, avg hold 7.8d
@@ -335,11 +333,11 @@ TTWO: 5 trades, 40% won, avg -0.99%, total -5$, avg hold 5.6d
 DCR: 1 trade, 0% won, avg -4.97%, total -5$, avg hold 11.2d
 AZO: 6 trades, 50% won, avg -0.83%, total -5$, avg hold 9.7d
 IRM: 8 trades, 38% won, avg -0.62%, total -5$, avg hold 5.4d
-AVY: 5 trades, 60% won, avg -1.01%, total -5$, avg hold 8.7d
 NVR: 3 trades, 33% won, avg -1.70%, total -5$, avg hold 4.3d
-ZBRA: 4 trades, 50% won, avg -1.28%, total -5$, avg hold 6.6d
-KHC: 7 trades, 43% won, avg -0.76%, total -5$, avg hold 4.8d
+ZBRA: 5 trades, 40% won, avg -1.04%, total -5$, avg hold 8.3d
+BNY: 2 trades, 0% won, avg -2.65%, total -5$, avg hold 10.4d
 COHR: 5 trades, 40% won, avg -1.06%, total -5$, avg hold 6.6d
+AVY: 6 trades, 50% won, avg -0.90%, total -5$, avg hold 9.6d
 EXPE: 5 trades, 40% won, avg -1.10%, total -6$, avg hold 9.0d
 TPR: 4 trades, 50% won, avg -1.38%, total -6$, avg hold 6.9d
 HSIC: 4 trades, 50% won, avg -1.41%, total -6$, avg hold 12.5d
@@ -349,6 +347,9 @@ INCY: 3 trades, 33% won, avg -1.92%, total -6$, avg hold 5.4d
 UAL: 8 trades, 38% won, avg -0.72%, total -6$, avg hold 6.6d
 CFG: 2 trades, 0% won, avg -2.93%, total -6$, avg hold 4.0d
 PEG: 4 trades, 25% won, avg -1.47%, total -6$, avg hold 4.2d
+BKR: 5 trades, 40% won, avg -1.19%, total -6$, avg hold 6.9d
+ITW: 6 trades, 33% won, avg -0.99%, total -6$, avg hold 8.8d
+MCHP: 6 trades, 33% won, avg -1.01%, total -6$, avg hold 10.1d
 LII: 4 trades, 50% won, avg -1.52%, total -6$, avg hold 11.0d
 SKYD: 1 trade, 0% won, avg -6.22%, total -6$, avg hold 12.0d
 ODFL: 9 trades, 33% won, avg -0.70%, total -6$, avg hold 4.1d
@@ -358,20 +359,22 @@ INTU: 3 trades, 33% won, avg -2.14%, total -6$, avg hold 8.0d
 MON: 1 trade, 0% won, avg -6.51%, total -7$, avg hold 3.8d
 AOS: 5 trades, 60% won, avg -1.30%, total -7$, avg hold 10.1d
 SLB: 6 trades, 50% won, avg -1.09%, total -7$, avg hold 5.2d
+PNC: 6 trades, 50% won, avg -1.10%, total -7$, avg hold 8.9d
 BX: 5 trades, 40% won, avg -1.33%, total -7$, avg hold 9.2d
 CVS: 6 trades, 50% won, avg -1.11%, total -7$, avg hold 5.9d
+ESS: 7 trades, 43% won, avg -0.98%, total -7$, avg hold 8.5d
 PH: 6 trades, 33% won, avg -1.15%, total -7$, avg hold 4.7d
+DOW: 6 trades, 33% won, avg -1.17%, total -7$, avg hold 6.9d
 LUNC: 11 trades, 36% won, avg -0.64%, total -7$, avg hold 42h
 EME: 9 trades, 33% won, avg -0.79%, total -7$, avg hold 5.9d
-PNC: 5 trades, 40% won, avg -1.43%, total -7$, avg hold 7.8d
 AMAT: 1 trade, 0% won, avg -7.16%, total -7$, avg hold 5.1d
 PNW: 3 trades, 33% won, avg -2.41%, total -7$, avg hold 9.1d
 KEY: 7 trades, 43% won, avg -1.06%, total -7$, avg hold 4.7d
 PLD: 5 trades, 20% won, avg -1.51%, total -8$, avg hold 10.7d
 DOC: 6 trades, 17% won, avg -1.26%, total -8$, avg hold 4.8d
 GL: 3 trades, 0% won, avg -2.53%, total -8$, avg hold 8.9d
+KITE: 10 trades, 30% won, avg -0.76%, total -8$, avg hold 37h
 RF: 6 trades, 33% won, avg -1.28%, total -8$, avg hold 3.7d
-BKR: 4 trades, 25% won, avg -1.94%, total -8$, avg hold 5.1d
 ADBE: 6 trades, 33% won, avg -1.31%, total -8$, avg hold 4.7d
 MPWR: 5 trades, 20% won, avg -1.58%, total -8$, avg hold 4.6d
 BP: 1 trade, 0% won, avg -7.91%, total -8$, avg hold 30h
@@ -386,8 +389,6 @@ XOM: 2 trades, 50% won, avg -4.20%, total -8$, avg hold 8.9d
 ADSK: 7 trades, 43% won, avg -1.20%, total -8$, avg hold 6.7d
 MNST: 5 trades, 40% won, avg -1.71%, total -9$, avg hold 8.8d
 WY: 2 trades, 0% won, avg -4.28%, total -9$, avg hold 4.0d
-DOW: 5 trades, 20% won, avg -1.77%, total -9$, avg hold 5.4d
-WFC: 5 trades, 20% won, avg -1.77%, total -9$, avg hold 3.8d
 TER: 3 trades, 33% won, avg -2.97%, total -9$, avg hold 46h
 APD: 8 trades, 50% won, avg -1.13%, total -9$, avg hold 5.3d
 ELV: 6 trades, 33% won, avg -1.51%, total -9$, avg hold 5.5d
@@ -396,22 +397,23 @@ EBAY: 4 trades, 0% won, avg -2.29%, total -9$, avg hold 12.3d
 DLR: 8 trades, 38% won, avg -1.15%, total -9$, avg hold 6.3d
 BAC: 5 trades, 20% won, avg -1.85%, total -9$, avg hold 5.6d
 TT: 8 trades, 38% won, avg -1.16%, total -9$, avg hold 5.7d
+WFC: 6 trades, 17% won, avg -1.54%, total -9$, avg hold 5.6d
 REG: 6 trades, 17% won, avg -1.55%, total -9$, avg hold 8.1d
 CARDS: 1 trade, 0% won, avg -9.41%, total -9$, avg hold 4h
 NOC: 8 trades, 38% won, avg -1.18%, total -9$, avg hold 4.8d
 TJX: 3 trades, 0% won, avg -3.16%, total -9$, avg hold 4.4d
-MCHP: 5 trades, 20% won, avg -1.90%, total -9$, avg hold 9.2d
+NWSA: 6 trades, 50% won, avg -1.59%, total -10$, avg hold 9.0d
 EOG: 6 trades, 50% won, avg -1.59%, total -10$, avg hold 7.8d
 WMB: 4 trades, 25% won, avg -2.40%, total -10$, avg hold 8.7d
 RJF: 6 trades, 17% won, avg -1.61%, total -10$, avg hold 5.6d
 SCHW: 6 trades, 17% won, avg -1.62%, total -10$, avg hold 6.6d
-NWSA: 5 trades, 40% won, avg -1.95%, total -10$, avg hold 7.8d
 FSLR: 4 trades, 50% won, avg -2.48%, total -10$, avg hold 5.2d
 NTRS: 5 trades, 20% won, avg -1.98%, total -10$, avg hold 5.6d
 ISRG: 7 trades, 29% won, avg -1.42%, total -10$, avg hold 5.1d
 IFF: 6 trades, 33% won, avg -1.67%, total -10$, avg hold 9.5d
 VYLR: 4 trades, 0% won, avg -2.52%, total -10$, avg hold 11.1d
 USB: 7 trades, 29% won, avg -1.45%, total -10$, avg hold 4.9d
+TRX: 23 trades, 35% won, avg -0.44%, total -10$, avg hold 3.5d
 AME: 7 trades, 29% won, avg -1.47%, total -10$, avg hold 7.6d
 WYNN: 2 trades, 0% won, avg -5.16%, total -10$, avg hold 10.0d
 RMD: 8 trades, 38% won, avg -1.30%, total -10$, avg hold 5.4d
@@ -421,7 +423,6 @@ GOOG: 3 trades, 0% won, avg -3.51%, total -11$, avg hold 2.3d
 AMCR: 7 trades, 29% won, avg -1.51%, total -11$, avg hold 5.6d
 COO: 3 trades, 0% won, avg -3.52%, total -11$, avg hold 6.4d
 KMI: 5 trades, 40% won, avg -2.12%, total -11$, avg hold 7.7d
-TFC: 6 trades, 33% won, avg -1.77%, total -11$, avg hold 7.0d
 TMUS: 2 trades, 0% won, avg -5.37%, total -11$, avg hold 9.0d
 NKE: 2 trades, 0% won, avg -5.48%, total -11$, avg hold 36h
 TSLA: 6 trades, 33% won, avg -1.84%, total -11$, avg hold 7.5d
@@ -436,35 +437,35 @@ T: 5 trades, 20% won, avg -2.33%, total -12$, avg hold 5.0d
 NSC: 5 trades, 40% won, avg -2.33%, total -12$, avg hold 9.4d
 SENT: 5 trades, 40% won, avg -2.33%, total -12$, avg hold 24h
 C: 5 trades, 20% won, avg -2.34%, total -12$, avg hold 4.6d
+TFC: 7 trades, 29% won, avg -1.68%, total -12$, avg hold 8.0d
 SOLV: 6 trades, 17% won, avg -1.98%, total -12$, avg hold 5.8d
 GM: 5 trades, 40% won, avg -2.38%, total -12$, avg hold 6.1d
 COP: 2 trades, 0% won, avg -5.96%, total -12$, avg hold 16.9d
 SYF: 5 trades, 0% won, avg -2.39%, total -12$, avg hold 3.6d
+LYB: 6 trades, 33% won, avg -2.00%, total -12$, avg hold 9.2d
 ALB: 2 trades, 0% won, avg -6.01%, total -12$, avg hold 39h
 BA: 3 trades, 0% won, avg -4.01%, total -12$, avg hold 7.4d
 PCG: 5 trades, 0% won, avg -2.42%, total -12$, avg hold 6.6d
 LEN: 6 trades, 33% won, avg -2.02%, total -12$, avg hold 6.4d
 CEG: 7 trades, 29% won, avg -1.75%, total -12$, avg hold 7.1d
 SBAC: 9 trades, 44% won, avg -1.38%, total -12$, avg hold 5.2d
-META: 5 trades, 20% won, avg -2.50%, total -12$, avg hold 6.4d
-AXP: 9 trades, 33% won, avg -1.39%, total -13$, avg hold 4.3d
 FOXA: 8 trades, 25% won, avg -1.58%, total -13$, avg hold 5.3d
-KDP: 3 trades, 33% won, avg -4.28%, total -13$, avg hold 14.8d
+AXP: 10 trades, 30% won, avg -1.27%, total -13$, avg hold 5.4d
 UBER: 5 trades, 20% won, avg -2.59%, total -13$, avg hold 6.0d
 L: 5 trades, 20% won, avg -2.59%, total -13$, avg hold 8.8d
 EQT: 7 trades, 29% won, avg -1.85%, total -13$, avg hold 4.3d
-LYB: 5 trades, 20% won, avg -2.59%, total -13$, avg hold 8.1d
 BLK: 5 trades, 20% won, avg -2.61%, total -13$, avg hold 10.2d
-LDO: 8 trades, 25% won, avg -1.65%, total -13$, avg hold 20h
 APT: 12 trades, 33% won, avg -1.10%, total -13$, avg hold 35h
 OKE: 5 trades, 20% won, avg -2.69%, total -13$, avg hold 5.2d
 MTB: 6 trades, 0% won, avg -2.27%, total -14$, avg hold 8.6d
 ROST: 5 trades, 20% won, avg -2.77%, total -14$, avg hold 6.5d
 ECHO: 4 trades, 25% won, avg -3.48%, total -14$, avg hold 11.0d
 LULU: 4 trades, 0% won, avg -3.52%, total -14$, avg hold 5.8d
+KDP: 4 trades, 25% won, avg -3.52%, total -14$, avg hold 14.6d
 COIN: 3 trades, 33% won, avg -4.70%, total -14$, avg hold 5.0d
 BG: 7 trades, 29% won, avg -2.03%, total -14$, avg hold 7.9d
 RDDT: 3 trades, 0% won, avg -4.75%, total -14$, avg hold 2.0d
+META: 6 trades, 17% won, avg -2.40%, total -14$, avg hold 7.7d
 LDOS: 4 trades, 25% won, avg -3.61%, total -14$, avg hold 5.7d
 LHX: 4 trades, 0% won, avg -3.65%, total -15$, avg hold 3.4d
 IEX: 10 trades, 30% won, avg -1.48%, total -15$, avg hold 4.1d
@@ -480,12 +481,9 @@ UB: 6 trades, 17% won, avg -2.65%, total -16$, avg hold 3.1d
 CNC: 6 trades, 33% won, avg -2.65%, total -16$, avg hold 7.7d
 IBKR: 7 trades, 14% won, avg -2.33%, total -16$, avg hold 4.4d
 SPX: 18 trades, 44% won, avg -0.92%, total -17$, avg hold 29h
-VIRTUAL: 12 trades, 25% won, avg -1.39%, total -17$, avg hold 21h
-FIL: 9 trades, 22% won, avg -1.87%, total -17$, avg hold 3.0d
 TEL: 7 trades, 14% won, avg -2.40%, total -17$, avg hold 7.9d
 CBRE: 10 trades, 20% won, avg -1.69%, total -17$, avg hold 4.1d
 KLAC: 2 trades, 0% won, avg -8.46%, total -17$, avg hold 3.5d
-J: 6 trades, 33% won, avg -2.82%, total -17$, avg hold 7.2d
 GIS: 4 trades, 0% won, avg -4.27%, total -17$, avg hold 5.4d
 EXE: 5 trades, 0% won, avg -3.42%, total -17$, avg hold 5.5d
 AKE: 4 trades, 25% won, avg -4.33%, total -17$, avg hold 13h
@@ -496,13 +494,14 @@ BKNG: 4 trades, 0% won, avg -4.51%, total -18$, avg hold 3.3d
 CRM: 5 trades, 0% won, avg -3.61%, total -18$, avg hold 4.4d
 GOOGL: 7 trades, 14% won, avg -2.59%, total -18$, avg hold 4.0d
 VRT: 3 trades, 0% won, avg -6.04%, total -18$, avg hold 4.0d
+J: 7 trades, 29% won, avg -2.60%, total -18$, avg hold 8.3d
 FRAX: 3 trades, 33% won, avg -6.11%, total -18$, avg hold 32h
 PODD: 6 trades, 17% won, avg -3.07%, total -18$, avg hold 5.5d
 ORCL: 4 trades, 0% won, avg -4.62%, total -18$, avg hold 5.0d
 GPC: 8 trades, 25% won, avg -2.34%, total -19$, avg hold 5.2d
 WDAY: 4 trades, 0% won, avg -4.69%, total -19$, avg hold 4.4d
 APH: 7 trades, 29% won, avg -2.69%, total -19$, avg hold 7.0d
-TRUMP: 12 trades, 25% won, avg -1.60%, total -19$, avg hold 19h
+LDO: 9 trades, 22% won, avg -2.13%, total -19$, avg hold 18h
 COF: 8 trades, 25% won, avg -2.44%, total -20$, avg hold 3.8d
 IP: 9 trades, 33% won, avg -2.19%, total -20$, avg hold 4.1d
 MSFT: 4 trades, 0% won, avg -4.93%, total -20$, avg hold 5.3d
@@ -516,6 +515,8 @@ ADM: 4 trades, 0% won, avg -5.25%, total -21$, avg hold 9.8d
 SW: 4 trades, 25% won, avg -5.38%, total -22$, avg hold 10.5d
 FCX: 4 trades, 0% won, avg -5.39%, total -22$, avg hold 3.0d
 TPL: 5 trades, 0% won, avg -4.34%, total -22$, avg hold 4.8d
+VIRTUAL: 13 trades, 23% won, avg -1.73%, total -23$, avg hold 21h
+FIL: 10 trades, 20% won, avg -2.25%, total -23$, avg hold 2.7d
 VET: 13 trades, 23% won, avg -1.75%, total -23$, avg hold 36h
 GPN: 4 trades, 0% won, avg -5.72%, total -23$, avg hold 11.8d
 ADI: 7 trades, 14% won, avg -3.32%, total -23$, avg hold 4.3d
@@ -525,121 +526,92 @@ CAKE: 13 trades, 38% won, avg -1.88%, total -24$, avg hold 42h
 UNH: 5 trades, 20% won, avg -5.00%, total -25$, avg hold 8.2d
 KEYS: 5 trades, 0% won, avg -5.02%, total -25$, avg hold 4.7d
 CAP: 1 trade, 0% won, avg -25.26%, total -25$, avg hold 17h
-BSV: 13 trades, 15% won, avg -1.97%, total -26$, avg hold 35h
 CARR: 6 trades, 17% won, avg -4.36%, total -26$, avg hold 6.9d
+TRUMP: 13 trades, 23% won, avg -2.03%, total -26$, avg hold 29h
 RAY: 10 trades, 20% won, avg -2.73%, total -27$, avg hold 38h
 ROK: 6 trades, 0% won, avg -4.70%, total -28$, avg hold 6.8d
+BSV: 14 trades, 14% won, avg -2.10%, total -29$, avg hold 39h
 XYZ: 6 trades, 0% won, avg -4.90%, total -29$, avg hold 7.9d
 RAIN: 3 trades, 0% won, avg -10.09%, total -30$, avg hold 2.7d
 WSM: 3 trades, 0% won, avg -10.36%, total -31$, avg hold 6.4d
-PENGU: 20 trades, 35% won, avg -1.56%, total -31$, avg hold 20h
 STX: 16 trades, 31% won, avg -1.99%, total -32$, avg hold 21h
-BTC: 15 trades, 27% won, avg -2.13%, total -32$, avg hold 37h
 WBT: 13 trades, 23% won, avg -2.57%, total -33$, avg hold 37h
 NEXO: 15 trades, 0% won, avg -2.24%, total -34$, avg hold 3.8d
 M: 19 trades, 37% won, avg -1.80%, total -34$, avg hold 2.6d
-AERO: 13 trades, 23% won, avg -2.64%, total -34$, avg hold 21h
 BTW: 12 trades, 42% won, avg -2.87%, total -34$, avg hold 41h
-SEI: 15 trades, 27% won, avg -2.30%, total -34$, avg hold 38h
 ENA: 21 trades, 33% won, avg -1.65%, total -35$, avg hold 48h
 STABLE: 18 trades, 39% won, avg -1.98%, total -36$, avg hold 26h
+PENGU: 21 trades, 33% won, avg -1.73%, total -36$, avg hold 21h
 CDNS: 10 trades, 20% won, avg -3.67%, total -37$, avg hold 4.6d
 HOOD: 5 trades, 0% won, avg -7.86%, total -39$, avg hold 4.4d
 XDC: 19 trades, 21% won, avg -2.08%, total -40$, avg hold 24h
+SEI: 16 trades, 25% won, avg -2.50%, total -40$, avg hold 37h
 SMCI: 6 trades, 0% won, avg -6.67%, total -40$, avg hold 4.8d
-PEPE: 34 trades, 47% won, avg -1.25%, total -42$, avg hold 2.4d
+BTC: 16 trades, 25% won, avg -2.54%, total -41$, avg hold 38h
+AERO: 14 trades, 21% won, avg -2.94%, total -41$, avg hold 22h
 ETHFI: 22 trades, 32% won, avg -1.93%, total -42$, avg hold 32h
 KAS: 30 trades, 27% won, avg -1.42%, total -43$, avg hold 3.0d
-HTX: 26 trades, 38% won, avg -1.69%, total -44$, avg hold 3.5d
 HYPE: 24 trades, 29% won, avg -1.85%, total -44$, avg hold 28h
+HTX: 27 trades, 37% won, avg -1.67%, total -45$, avg hold 3.5d
 UNI: 21 trades, 38% won, avg -2.26%, total -47$, avg hold 2.3d
 NOW: 6 trades, 17% won, avg -8.12%, total -49$, avg hold 3.4d
-PYTH: 12 trades, 17% won, avg -4.13%, total -50$, avg hold 33h
 PI: 25 trades, 40% won, avg -1.99%, total -50$, avg hold 3.2d
 STRK: 15 trades, 33% won, avg -3.43%, total -51$, avg hold 38h
-BGB: 26 trades, 8% won, avg -1.99%, total -52$, avg hold 4.7d
 XTZ: 16 trades, 19% won, avg -3.29%, total -53$, avg hold 38h
 CRV: 16 trades, 12% won, avg -3.35%, total -54$, avg hold 29h
-DRV: 15 trades, 20% won, avg -3.58%, total -54$, avg hold 33h
-ZEC: 39 trades, 33% won, avg -1.41%, total -55$, avg hold 2.0d
+BGB: 27 trades, 7% won, avg -2.00%, total -54$, avg hold 4.6d
 Q: 4 trades, 25% won, avg -13.86%, total -55$, avg hold 3.0d
 ZRO: 18 trades, 22% won, avg -3.10%, total -56$, avg hold 43h
-BNB: 33 trades, 42% won, avg -1.73%, total -57$, avg hold 3.2d
+PYTH: 13 trades, 15% won, avg -4.45%, total -58$, avg hold 31h
+DRV: 16 trades, 19% won, avg -3.64%, total -58$, avg hold 31h
 WLFI: 15 trades, 13% won, avg -3.97%, total -60$, avg hold 40h
+BNB: 34 trades, 41% won, avg -1.82%, total -62$, avg hold 3.2d
 TIA: 16 trades, 25% won, avg -3.92%, total -63$, avg hold 44h
+ZEC: 40 trades, 32% won, avg -1.60%, total -64$, avg hold 48h
 FET: 17 trades, 0% won, avg -3.89%, total -66$, avg hold 33h
 KCS: 37 trades, 38% won, avg -1.81%, total -67$, avg hold 3.1d
-ETC: 28 trades, 32% won, avg -2.48%, total -69$, avg hold 3.1d
-ICP: 27 trades, 30% won, avg -3.07%, total -83$, avg hold 2.3d
+ETC: 29 trades, 31% won, avg -2.52%, total -73$, avg hold 3.0d
+PEPE: 41 trades, 39% won, avg -1.93%, total -79$, avg hold 2.4d
 CC: 39 trades, 31% won, avg -2.47%, total -96$, avg hold 3.1d
 BCH: 41 trades, 34% won, avg -2.43%, total -100$, avg hold 3.0d
 SKY: 33 trades, 15% won, avg -3.10%, total -102$, avg hold 3.0d
-JUP: 27 trades, 26% won, avg -3.81%, total -103$, avg hold 43h
+JUP: 28 trades, 25% won, avg -3.77%, total -106$, avg hold 46h
 DOGE: 34 trades, 15% won, avg -3.11%, total -106$, avg hold 47h
-ALGO: 36 trades, 28% won, avg -2.96%, total -106$, avg hold 3.0d
 INJ: 27 trades, 30% won, avg -4.00%, total -108$, avg hold 29h
 GRAM: 19 trades, 0% won, avg -5.78%, total -110$, avg hold 3.0d
-ETH: 30 trades, 13% won, avg -3.83%, total -115$, avg hold 34h
-LTC: 30 trades, 23% won, avg -3.86%, total -116$, avg hold 40h
-SUI: 30 trades, 10% won, avg -3.90%, total -117$, avg hold 47h
+ALGO: 37 trades, 27% won, avg -3.01%, total -112$, avg hold 3.0d
 ASTER: 28 trades, 21% won, avg -4.24%, total -119$, avg hold 3.0d
+ICP: 31 trades, 26% won, avg -3.84%, total -119$, avg hold 2.2d
 OKB: 41 trades, 27% won, avg -3.03%, total -124$, avg hold 3.1d
-SOL: 31 trades, 13% won, avg -4.27%, total -132$, avg hold 2.5d
-DOT: 32 trades, 16% won, avg -4.25%, total -136$, avg hold 3.0d
-SHIB: 36 trades, 22% won, avg -3.99%, total -144$, avg hold 2.7d
-QNT: 28 trades, 25% won, avg -5.30%, total -148$, avg hold 47h
-ARB: 37 trades, 30% won, avg -4.02%, total -149$, avg hold 2.1d
+SOL: 32 trades, 12% won, avg -4.22%, total -135$, avg hold 2.7d
+QNT: 29 trades, 28% won, avg -4.98%, total -144$, avg hold 46h
+SHIB: 37 trades, 22% won, avg -3.99%, total -148$, avg hold 2.6d
 LINK: 36 trades, 17% won, avg -4.21%, total -152$, avg hold 37h
-PUMP: 40 trades, 28% won, avg -3.85%, total -154$, avg hold 32h
 ATOM: 30 trades, 3% won, avg -5.16%, total -155$, avg hold 3.1d
-WLD: 32 trades, 22% won, avg -4.88%, total -156$, avg hold 43h
-ADA: 33 trades, 18% won, avg -4.93%, total -163$, avg hold 42h
+ARB: 38 trades, 29% won, avg -4.09%, total -155$, avg hold 2.0d
+PUMP: 41 trades, 27% won, avg -3.89%, total -160$, avg hold 31h
+WLD: 33 trades, 21% won, avg -4.93%, total -163$, avg hold 42h
 XLM: 36 trades, 8% won, avg -4.64%, total -167$, avg hold 45h
 NEAR: 27 trades, 15% won, avg -6.20%, total -167$, avg hold 2.0d
+DOT: 36 trades, 14% won, avg -4.72%, total -170$, avg hold 2.9d
+SUI: 40 trades, 8% won, avg -4.37%, total -175$, avg hold 37h
+ETH: 40 trades, 10% won, avg -4.45%, total -178$, avg hold 35h
+LTC: 39 trades, 18% won, avg -4.63%, total -180$, avg hold 39h
 AAVE: 37 trades, 19% won, avg -5.05%, total -187$, avg hold 2.3d
 ONDO: 27 trades, 4% won, avg -7.20%, total -195$, avg hold 36h
-MORPHO: 38 trades, 11% won, avg -5.25%, total -199$, avg hold 3.1d
-AVAX: 34 trades, 9% won, avg -6.12%, total -208$, avg hold 2.2d
-TAO: 44 trades, 16% won, avg -4.79%, total -211$, avg hold 2.3d
-POL: 46 trades, 15% won, avg -4.60%, total -212$, avg hold 39h
+MORPHO: 39 trades, 10% won, avg -5.27%, total -206$, avg hold 3.1d
+AVAX: 35 trades, 9% won, avg -6.09%, total -213$, avg hold 2.2d
 CRO: 37 trades, 0% won, avg -5.84%, total -216$, avg hold 3.6d
-LIT: 28 trades, 11% won, avg -7.76%, total -217$, avg hold 39h
-RENDER: 38 trades, 11% won, avg -5.78%, total -220$, avg hold 3.5d
+TAO: 45 trades, 16% won, avg -4.85%, total -218$, avg hold 2.3d
+LIT: 29 trades, 10% won, avg -7.66%, total -222$, avg hold 38h
+RENDER: 39 trades, 10% won, avg -5.72%, total -223$, avg hold 3.5d
+ADA: 43 trades, 14% won, avg -5.42%, total -233$, avg hold 42h
 HBAR: 37 trades, 11% won, avg -6.47%, total -239$, avg hold 48h
-MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
+MNT: 36 trades, 6% won, avg -6.79%, total -244$, avg hold 2.3d
+POL: 55 trades, 13% won, avg -5.50%, total -303$, avg hold 40h
 
 ## Open positions
 
-- AXP long (IN ZONE - WAIT) opened 17 Dec 20:00 at 298.67999, stop 293.5768, target 315.96834: -0.2% so far
-- BNY long (IN ZONE - WAIT) opened 17 Dec 20:00 at 139.25999, stop 137.30178, target 153.4825: -0.6% so far
-- CHRW long (BUY SIGNAL) opened 17 Dec 20:00 at 144.245, stop 134.86, target 150.43833: +3.9% so far
-- CINF long (IN ZONE - WAIT) opened 17 Dec 20:00 at 174.855, stop 171.04625, target 185.775: +2.2% so far
-- DDOG long (IN ZONE) opened 17 Dec 20:00 at 201.105, stop 192.03518, target 215.905: -0.4% so far
-- FTV long (IN ZONE) opened 17 Dec 20:00 at 63.415001, stop 60.859286, target 68.91: -0.4% so far
-- J long (IN ZONE) opened 17 Dec 20:00 at 144.205, stop 138.31629, target 151.98857: -1.2% so far
-- LVS long (IN ZONE - WAIT) opened 17 Dec 20:00 at 35.555, stop 34.122146, target 38.800001: +0.3% so far
-- LYB long (IN ZONE - WAIT) opened 17 Dec 20:00 at 46.880001, stop 45.393218, target 48.803333: +1.0% so far
-- MCHP long (IN ZONE) opened 17 Dec 20:00 at 62.759998, stop 60.688929, target 68.124546: +3.4% so far
-- NWSA long (IN ZONE - WAIT) opened 17 Dec 20:00 at 26.004999, stop 25.508035, target 27.054615: +0.2% so far
-- ROL long (IN ZONE - WAIT) opened 17 Dec 20:00 at 36.52, stop 35.889215, target 39.504999: +4.7% so far
-- SPGI long (IN ZONE) opened 17 Dec 20:00 at 453.185, stop 447.362, target 472.00804: +2.8% so far
-- ZBRA long (IN ZONE) opened 17 Dec 20:00 at 322.935, stop 315.79429, target 336.355: -0.1% so far
-- ALL long (BUY SIGNAL) opened 18 Dec 15:28 at 257.81, stop 247.13906, target 266.51001: +1.5% so far
-- AVY long (IN ZONE - WAIT) opened 18 Dec 15:28 at 173.46249, stop 171.23858, target 178.0675: -0.3% so far
-- BKR long (IN ZONE - WAIT) opened 18 Dec 15:28 at 46.875, stop 45.952501, target 49.913333: +1.8% so far
-- CSGP long (IN ZONE - WAIT) opened 18 Dec 15:28 at 31.059999, stop 30.325358, target 33.405: -0.7% so far
-- DOW long (IN ZONE - WAIT) opened 18 Dec 15:28 at 25.860001, stop 25.33075, target 28.33875: +1.8% so far
-- FDX long (IN ZONE) opened 18 Dec 15:28 at 302.48999, stop 297.21894, target 320.76368: +1.8% so far
-- GEN long (BUY SIGNAL) opened 18 Dec 15:28 at 32.060001, stop 30.161607, target none: +7.7% so far
-- GEHC long (BUY SIGNAL) opened 18 Dec 15:28 at 78.370003, stop 74.436574, target 79.910001: +0.7% so far
-- ITW long (BUY SIGNAL) opened 18 Dec 15:28 at 275.26001, stop 264.55018, target 295.515: -1.1% so far
-- KDP long (IN ZONE - WAIT) opened 18 Dec 15:28 at 33.365002, stop 32.688607, target 35.934286: -1.3% so far
-- KHC long (BUY SIGNAL) opened 18 Dec 15:28 at 23.700001, stop 23.063858, target 24.696111: +1.4% so far
-- META long (BUY SIGNAL) opened 18 Dec 15:28 at 715.28003, stop 676.12355, target 740.47334: -1.9% so far
-- PNC long (IN ZONE) opened 18 Dec 15:28 at 198.17, stop 194.97411, target 208.16143: +0.5% so far
-- ROP long (IN ZONE - WAIT) opened 18 Dec 15:28 at 453.60501, stop 443.79785, target 489.86: -0.5% so far
-- TFC long (IN ZONE - WAIT) opened 18 Dec 15:28 at 42.150002, stop 41.341428, target 43.702: -1.1% so far
-- WFC long (IN ZONE) opened 18 Dec 15:28 at 78.199997, stop 76.581252, target 80.805: -0.4% so far
 - MMM long (BUY SIGNAL) opened 21 Dec 17:45 at 184.4101, stop 182.06732, target 195.7: +0.5% so far
 - AKAM long (BUY SIGNAL) opened 21 Dec 17:45 at 119.13, stop 115.37286, target 128.86: +2.7% so far
 - AMZN long (IN ZONE) opened 21 Dec 17:45 at 268.70001, stop 261.89786, target 275.6625: +0.3% so far
@@ -697,8 +669,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - STLD long (IN ZONE - WAIT) opened 22 Dec 19:04 at 219, stop 212.52875, target 231.12333: +1.3% so far
 - TDG long (BUY SIGNAL) opened 22 Dec 19:04 at 1279.295, stop 1220.8178, target 1310.756: -1.4% so far
 - VZ long (BUY SIGNAL) opened 22 Dec 19:04 at 50.395, stop 47.692857, target 51.607499: +1.3% so far
-- MON long (IN ZONE) opened 22 Dec 23:48 at 0.008, stop 0.0077571429, target 0.013815: +13.2% so far
-- SOL long (BUY SIGNAL) opened 23 Dec 10:57 at 58.86, stop 57.699667, target 62.893333: +3.0% so far
+- MON long (IN ZONE) opened 22 Dec 23:48 at 0.008, stop 0.0077571429, target 0.013815: +15.1% so far
 - AMT long (BUY SIGNAL) opened 23 Dec 17:48 at 201.455, stop 190.40322, target 207.27: -3.0% so far
 - AON long (IN ZONE) opened 23 Dec 17:48 at 323.95001, stop 320.25251, target 331.47: +0.1% so far
 - BALL long (BUY SIGNAL) opened 23 Dec 17:48 at 64.019997, stop 61.17357, target 65.740002: -0.2% so far
@@ -713,7 +684,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - TKO long (BUY SIGNAL) opened 23 Dec 17:48 at 225.36501, stop 213.02118, target none: -2.5% so far
 - VEEV long (IN ZONE - WAIT) opened 23 Dec 17:48 at 272.42001, stop 265.86037, target 283.99167: +1.7% so far
 - WMT long (BUY SIGNAL) opened 23 Dec 17:48 at 123.3, stop 119.86925, target 126.49333: -0.3% so far
-- KCS long (IN ZONE - WAIT) opened 24 Dec 09:31 at 2.5965, stop 2.5508268, target 5.6967: +9.0% so far
+- KCS long (IN ZONE - WAIT) opened 24 Dec 09:31 at 2.5965, stop 2.5508268, target 5.6967: +1.3% so far
 - AIG long (BUY SIGNAL) opened 24 Dec 16:50 at 77.160004, stop 74.114289, target 78.074286: -0.5% so far
 - BSX long (BUY SIGNAL) opened 24 Dec 16:50 at 47.014999, stop 45.043572, target 49.9: -2.6% so far
 - CMCSA long (BUY SIGNAL) opened 24 Dec 16:50 at 27.285, stop 26.652143, target 28.760235: -0.2% so far
@@ -733,45 +704,38 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - VLO long (BUY SIGNAL) opened 24 Dec 16:50 at 367.57999, stop 355.95279, target none: +2.8% so far
 - ZTS long (BUY SIGNAL) opened 24 Dec 16:50 at 83.230003, stop 81.048167, target 85.900002: -1.5% so far
 - DUK long (BUY SIGNAL) opened 25 Dec 15:58 at 129.14, stop 124.02536, target 132.858: -1.8% so far
-- ESS long (BUY SIGNAL) opened 25 Dec 15:58 at 282.10001, stop 272.2468, target 287.81143: -3.9% so far
 - EXC long (BUY SIGNAL) opened 25 Dec 15:58 at 44.049999, stop 42.625716, target 44.916: -2.2% so far
-- KIM long (BUY SIGNAL) opened 25 Dec 15:58 at 25.040001, stop 24.437501, target 25.99: -2.6% so far
 - NSC long (BUY SIGNAL) opened 25 Dec 15:58 at 332.45001, stop 320.29, target 345.33333: -1.1% so far
-- AAVE long (CROSS B TP1) opened 26 Dec 18:57 at 94.77, stop 89.146786, target 100.39321: +1.1% so far
-- AAVE long (CROSS B TP2) opened 26 Dec 18:57 at 94.77, stop 89.146786, target 106.01643: +1.1% so far
-- AAVE long (CROSS B TP3) opened 26 Dec 18:57 at 94.77, stop 89.146786, target 111.63964: +1.1% so far
-- AAVE long (CROSS C TP1) opened 26 Dec 18:57 at 94.77, stop 89.146786, target 100.39321: +1.1% so far
-- AAVE long (CROSS C TP2) opened 26 Dec 18:57 at 94.77, stop 89.146786, target 106.01643: +1.1% so far
-- AAVE long (CROSS C TP3) opened 26 Dec 18:57 at 94.77, stop 89.146786, target 111.63964: +1.1% so far
-- TRUMP long (IN ZONE - WAIT) opened 26 Dec 18:57 at 0.75, stop 0.71967857, target 0.77728571: -0.1% so far
-- NIGHT long (RECLAIM B TP3) opened 26 Dec 22:40 at 0.03804, stop 0.03568848, target 0.04509456: +13.7% so far
-- NIGHT long (RECLAIM C TP3) opened 26 Dec 22:40 at 0.03804, stop 0.03568848, target 0.04509456: +13.7% so far
-- SKY long (RECLAIM B TP1) opened 27 Dec 01:56 at 0.04405, stop 0.04153676, target 0.04656324: +0.6% so far
-- SKY long (RECLAIM B TP2) opened 27 Dec 01:56 at 0.04405, stop 0.04153676, target 0.04907648: +0.6% so far
-- SKY long (RECLAIM B TP3) opened 27 Dec 01:56 at 0.04405, stop 0.04153676, target 0.05158972: +0.6% so far
-- SKY long (RECLAIM C TP1) opened 27 Dec 01:56 at 0.04405, stop 0.04153676, target 0.04656324: +0.6% so far
-- SKY long (RECLAIM C TP2) opened 27 Dec 01:56 at 0.04405, stop 0.04153676, target 0.04907648: +0.6% so far
-- SKY long (RECLAIM C TP3) opened 27 Dec 01:56 at 0.04405, stop 0.04153676, target 0.05158972: +0.6% so far
+- AAVE long (CROSS B TP1) opened 26 Dec 18:57 at 94.77, stop 89.146786, target 100.39321: -4.0% so far
+- AAVE long (CROSS B TP2) opened 26 Dec 18:57 at 94.77, stop 89.146786, target 106.01643: -4.0% so far
+- AAVE long (CROSS B TP3) opened 26 Dec 18:57 at 94.77, stop 89.146786, target 111.63964: -4.0% so far
+- AAVE long (CROSS C TP1) opened 26 Dec 18:57 at 94.77, stop 89.146786, target 100.39321: -4.0% so far
+- AAVE long (CROSS C TP2) opened 26 Dec 18:57 at 94.77, stop 89.146786, target 106.01643: -4.0% so far
+- AAVE long (CROSS C TP3) opened 26 Dec 18:57 at 94.77, stop 89.146786, target 111.63964: -4.0% so far
+- NIGHT long (RECLAIM B TP3) opened 26 Dec 22:40 at 0.03804, stop 0.03568848, target 0.04509456: +7.8% so far
+- NIGHT long (RECLAIM C TP3) opened 26 Dec 22:40 at 0.03804, stop 0.03568848, target 0.04509456: +7.8% so far
+- SKY long (RECLAIM B TP1) opened 27 Dec 01:56 at 0.04405, stop 0.04153676, target 0.04656324: -1.9% so far
+- SKY long (RECLAIM B TP2) opened 27 Dec 01:56 at 0.04405, stop 0.04153676, target 0.04907648: -1.9% so far
+- SKY long (RECLAIM B TP3) opened 27 Dec 01:56 at 0.04405, stop 0.04153676, target 0.05158972: -1.9% so far
+- SKY long (RECLAIM C TP1) opened 27 Dec 01:56 at 0.04405, stop 0.04153676, target 0.04656324: -1.9% so far
+- SKY long (RECLAIM C TP2) opened 27 Dec 01:56 at 0.04405, stop 0.04153676, target 0.04907648: -1.9% so far
+- SKY long (RECLAIM C TP3) opened 27 Dec 01:56 at 0.04405, stop 0.04153676, target 0.05158972: -1.9% so far
 - U long (CROSS B TP1) opened 27 Dec 08:24 at 1.0005, stop 0.99880357, target 1.0021964: -0.2% so far
 - U long (CROSS B TP2) opened 27 Dec 08:24 at 1.0005, stop 0.99880357, target 1.0038929: -0.2% so far
 - U long (CROSS B TP3) opened 27 Dec 08:24 at 1.0005, stop 0.99880357, target 1.0055893: -0.2% so far
 - U long (CROSS C TP1) opened 27 Dec 08:24 at 1.0005, stop 0.99880357, target 1.0021964: -0.2% so far
 - U long (CROSS C TP2) opened 27 Dec 08:24 at 1.0005, stop 0.99880357, target 1.0038929: -0.2% so far
 - U long (CROSS C TP3) opened 27 Dec 08:24 at 1.0005, stop 0.99880357, target 1.0055893: -0.2% so far
-- JUP long (IN ZONE) opened 28 Dec 11:58 at 0.1872, stop 0.18240357, target 0.204225: +5.6% so far
-- NEAR long (RECLAIM B TP2) opened 29 Dec 04:15 at 2.2596, stop 2.0240438, target 2.7307124: +18.3% so far
-- NEAR long (RECLAIM B TP3) opened 29 Dec 04:15 at 2.2596, stop 2.0240438, target 2.9662686: +18.3% so far
-- NEAR long (RECLAIM C TP2) opened 29 Dec 04:15 at 2.2596, stop 2.0240438, target 2.7307124: +18.3% so far
-- NEAR long (RECLAIM C TP3) opened 29 Dec 04:15 at 2.2596, stop 2.0240438, target 2.9662686: +18.3% so far
-- AVAX long (IN ZONE - WAIT) opened 29 Dec 12:46 at 5.594, stop 5.4652857, target 5.8431667: +0.2% so far
-- BSV long (BUY SIGNAL) opened 29 Dec 12:46 at 14.01, stop 13.748571, target 14.34: -0.7% so far
-- PEARL long (RECLAIM B TP1) opened 29 Dec 20:31 at 1.432, stop 1.271452, target 1.592548: -3.8% so far
-- PEARL long (RECLAIM B TP2) opened 29 Dec 20:31 at 1.432, stop 1.271452, target 1.753096: -3.8% so far
-- PEARL long (RECLAIM B TP3) opened 29 Dec 20:31 at 1.432, stop 1.271452, target 1.913644: -3.8% so far
-- PEARL long (RECLAIM C TP1) opened 29 Dec 20:31 at 1.432, stop 1.271452, target 1.592548: -3.8% so far
-- PEARL long (RECLAIM C TP2) opened 29 Dec 20:31 at 1.432, stop 1.271452, target 1.753096: -3.8% so far
-- PEARL long (RECLAIM C TP3) opened 29 Dec 20:31 at 1.432, stop 1.271452, target 1.913644: -3.8% so far
-- RENDER long (IN ZONE - WAIT) opened 29 Dec 20:31 at 0.978, stop 0.95042857, target 1.04275: +2.4% so far
+- NEAR long (RECLAIM B TP2) opened 29 Dec 04:15 at 2.2596, stop 2.0240438, target 2.7307124: +8.8% so far
+- NEAR long (RECLAIM B TP3) opened 29 Dec 04:15 at 2.2596, stop 2.0240438, target 2.9662686: +8.8% so far
+- NEAR long (RECLAIM C TP2) opened 29 Dec 04:15 at 2.2596, stop 2.0240438, target 2.7307124: +8.8% so far
+- NEAR long (RECLAIM C TP3) opened 29 Dec 04:15 at 2.2596, stop 2.0240438, target 2.9662686: +8.8% so far
+- PEARL long (RECLAIM B TP1) opened 29 Dec 20:31 at 1.432, stop 1.271452, target 1.592548: -4.2% so far
+- PEARL long (RECLAIM B TP2) opened 29 Dec 20:31 at 1.432, stop 1.271452, target 1.753096: -4.2% so far
+- PEARL long (RECLAIM B TP3) opened 29 Dec 20:31 at 1.432, stop 1.271452, target 1.913644: -4.2% so far
+- PEARL long (RECLAIM C TP1) opened 29 Dec 20:31 at 1.432, stop 1.271452, target 1.592548: -4.2% so far
+- PEARL long (RECLAIM C TP2) opened 29 Dec 20:31 at 1.432, stop 1.271452, target 1.753096: -4.2% so far
+- PEARL long (RECLAIM C TP3) opened 29 Dec 20:31 at 1.432, stop 1.271452, target 1.913644: -4.2% so far
 - CSX long (BUY SIGNAL) opened 29 Dec 20:31 at 50.078999, stop 48.541966, target 52.556667: -2.1% so far
 - DTE long (BUY SIGNAL) opened 29 Dec 20:31 at 137.045, stop 132.86857, target 139.90667: -2.3% so far
 - EOG long (IN ZONE) opened 29 Dec 20:31 at 150.575, stop 146.72508, target 153.23333: -1.1% so far
@@ -782,14 +746,6 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - STT long (IN ZONE - WAIT) opened 29 Dec 20:31 at 157.60001, stop 152.93733, target 164.7: -2.8% so far
 - TTWO long (IN ZONE - WAIT) opened 29 Dec 20:31 at 208.11, stop 201.89428, target 219.168: -1.8% so far
 - TSLA long (IN ZONE) opened 29 Dec 20:31 at 384.01999, stop 373.28857, target 411.66: +1.4% so far
-- PEPE long (RECLAIM B TP1) opened 30 Dec 08:31 at 3.848e-06, stop 3.664656e-06, target 4.031344e-06: -3.3% so far
-- PEPE long (RECLAIM B TP2) opened 30 Dec 08:31 at 3.848e-06, stop 3.664656e-06, target 4.214688e-06: -3.3% so far
-- PEPE long (RECLAIM B TP3) opened 30 Dec 08:31 at 3.848e-06, stop 3.664656e-06, target 4.398032e-06: -3.3% so far
-- PEPE long (RECLAIM C TP1) opened 30 Dec 08:31 at 3.848e-06, stop 3.664656e-06, target 4.031344e-06: -3.3% so far
-- PEPE long (RECLAIM C TP2) opened 30 Dec 08:31 at 3.848e-06, stop 3.664656e-06, target 4.214688e-06: -3.3% so far
-- PEPE long (RECLAIM C TP3) opened 30 Dec 08:31 at 3.848e-06, stop 3.664656e-06, target 4.398032e-06: -3.3% so far
-- HTX long (IN ZONE) opened 30 Dec 08:31 at 1.309e-06, stop 1.3022857e-06, target 1.433e-06: -0.1% so far
-- PENGU long (BUY SIGNAL) opened 30 Dec 16:29 at 0.003509, stop 0.0033877464, target 0.004012: +2.0% so far
 - AMAT long (IN ZONE - WAIT) opened 30 Dec 16:29 at 290.97, stop 278.2577, target 316.34251: -1.8% so far
 - CPRT long (BUY SIGNAL) opened 30 Dec 16:29 at 33.992802, stop 33.41643, target 38.795: -0.4% so far
 - XOM long (BUY SIGNAL) opened 30 Dec 16:29 at 162.06, stop 157.48465, target 164.87333: +0.8% so far
@@ -801,76 +757,20 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - NOW long (IN ZONE - WAIT) opened 30 Dec 16:29 at 81.669998, stop 79.739857, target 95.095001: -0.2% so far
 - SO long (IN ZONE - WAIT) opened 30 Dec 16:29 at 93.449997, stop 91.024998, target 95.323999: -1.1% so far
 - VRTX long (IN ZONE) opened 30 Dec 16:29 at 515.08002, stop 502.27948, target 531.78: -0.7% so far
-- MORPHO long (IN ZONE - WAIT) opened 30 Dec 22:21 at 1.483, stop 1.4567143, target 1.60685: +0.5% so far
-- ADA long (RECLAIM A TP1) opened 31 Dec 02:52 at 0.1295, stop 0.121257, target 0.137743: -1.1% so far
-- ADA long (RECLAIM A TP2) opened 31 Dec 02:52 at 0.1295, stop 0.121257, target 0.145986: -1.1% so far
-- ADA long (RECLAIM A TP3) opened 31 Dec 02:52 at 0.1295, stop 0.121257, target 0.154229: -1.1% so far
-- ADA long (RECLAIM B TP1) opened 31 Dec 02:52 at 0.1295, stop 0.121257, target 0.137743: -1.1% so far
-- ADA long (RECLAIM B TP2) opened 31 Dec 02:52 at 0.1295, stop 0.121257, target 0.145986: -1.1% so far
-- ADA long (RECLAIM B TP3) opened 31 Dec 02:52 at 0.1295, stop 0.121257, target 0.154229: -1.1% so far
-- ADA long (RECLAIM C TP1) opened 31 Dec 02:52 at 0.1295, stop 0.121257, target 0.137743: -1.1% so far
-- ADA long (RECLAIM C TP2) opened 31 Dec 02:52 at 0.1295, stop 0.121257, target 0.145986: -1.1% so far
-- ADA long (RECLAIM C TP3) opened 31 Dec 02:52 at 0.1295, stop 0.121257, target 0.154229: -1.1% so far
-- DOT long (RECLAIM A TP1) opened 31 Dec 02:52 at 0.5514, stop 0.50898, target 0.59382: -2.0% so far
-- DOT long (RECLAIM A TP2) opened 31 Dec 02:52 at 0.5514, stop 0.50898, target 0.63624: -2.0% so far
-- DOT long (RECLAIM A TP3) opened 31 Dec 02:52 at 0.5514, stop 0.50898, target 0.67866: -2.0% so far
-- ICP long (RECLAIM A TP1) opened 31 Dec 02:52 at 1.455, stop 1.348298, target 1.561702: -1.2% so far
-- ICP long (RECLAIM A TP2) opened 31 Dec 02:52 at 1.455, stop 1.348298, target 1.668404: -1.2% so far
-- ICP long (RECLAIM A TP3) opened 31 Dec 02:52 at 1.455, stop 1.348298, target 1.775106: -1.2% so far
-- POL long (RECLAIM A TP1) opened 31 Dec 02:52 at 0.05779, stop 0.05328322, target 0.06229678: -4.2% so far
-- POL long (RECLAIM A TP2) opened 31 Dec 02:52 at 0.05779, stop 0.05328322, target 0.06680356: -4.2% so far
-- POL long (RECLAIM A TP3) opened 31 Dec 02:52 at 0.05779, stop 0.05328322, target 0.07131034: -4.2% so far
-- POL long (RECLAIM B TP1) opened 31 Dec 02:52 at 0.05779, stop 0.05328322, target 0.06229678: -4.2% so far
-- POL long (RECLAIM B TP2) opened 31 Dec 02:52 at 0.05779, stop 0.05328322, target 0.06680356: -4.2% so far
-- POL long (RECLAIM B TP3) opened 31 Dec 02:52 at 0.05779, stop 0.05328322, target 0.07131034: -4.2% so far
-- POL long (RECLAIM C TP1) opened 31 Dec 02:52 at 0.05779, stop 0.05328322, target 0.06229678: -4.2% so far
-- POL long (RECLAIM C TP2) opened 31 Dec 02:52 at 0.05779, stop 0.05328322, target 0.06680356: -4.2% so far
-- POL long (RECLAIM C TP3) opened 31 Dec 02:52 at 0.05779, stop 0.05328322, target 0.07131034: -4.2% so far
-- BTC long (BUY SIGNAL) opened 31 Dec 02:52 at 51055.6, stop 48872.876, target 58091.825: -3.2% so far
-- GRASS long (BUY SIGNAL) opened 31 Dec 02:52 at 0.3431, stop 0.31519286, target 0.394025: +1.2% so far
-- ETH long (CROSS A TP1) opened 31 Dec 09:59 at 1634.35, stop 1561.075, target 1707.625: -1.4% so far
-- ETH long (CROSS A TP2) opened 31 Dec 09:59 at 1634.35, stop 1561.075, target 1780.9: -1.4% so far
-- ETH long (CROSS A TP3) opened 31 Dec 09:59 at 1634.35, stop 1561.075, target 1854.175: -1.4% so far
-- ETH long (CROSS B TP1) opened 31 Dec 09:59 at 1634.35, stop 1561.075, target 1707.625: -1.4% so far
-- ETH long (CROSS B TP2) opened 31 Dec 09:59 at 1634.35, stop 1561.075, target 1780.9: -1.4% so far
-- ETH long (CROSS B TP3) opened 31 Dec 09:59 at 1634.35, stop 1561.075, target 1854.175: -1.4% so far
-- ETH long (CROSS C TP1) opened 31 Dec 09:59 at 1634.35, stop 1561.075, target 1707.625: -1.4% so far
-- ETH long (CROSS C TP2) opened 31 Dec 09:59 at 1634.35, stop 1561.075, target 1780.9: -1.4% so far
-- ETH long (CROSS C TP3) opened 31 Dec 09:59 at 1634.35, stop 1561.075, target 1854.175: -1.4% so far
-- LTC long (RECLAIM A TP1) opened 31 Dec 09:59 at 41.45, stop 39.00184, target 43.89816: -3.8% so far
-- LTC long (RECLAIM A TP2) opened 31 Dec 09:59 at 41.45, stop 39.00184, target 46.34632: -3.8% so far
-- LTC long (RECLAIM A TP3) opened 31 Dec 09:59 at 41.45, stop 39.00184, target 48.79448: -3.8% so far
-- LTC long (RECLAIM B TP1) opened 31 Dec 09:59 at 41.45, stop 39.00184, target 43.89816: -3.8% so far
-- LTC long (RECLAIM B TP2) opened 31 Dec 09:59 at 41.45, stop 39.00184, target 46.34632: -3.8% so far
-- LTC long (RECLAIM B TP3) opened 31 Dec 09:59 at 41.45, stop 39.00184, target 48.79448: -3.8% so far
-- LTC long (RECLAIM C TP1) opened 31 Dec 09:59 at 41.45, stop 39.00184, target 43.89816: -3.8% so far
-- LTC long (RECLAIM C TP2) opened 31 Dec 09:59 at 41.45, stop 39.00184, target 46.34632: -3.8% so far
-- LTC long (RECLAIM C TP3) opened 31 Dec 09:59 at 41.45, stop 39.00184, target 48.79448: -3.8% so far
-- QNT long (RECLAIM A TP1) opened 31 Dec 09:59 at 118.17, stop 110.83788, target 125.50212: -2.1% so far
-- QNT long (RECLAIM A TP2) opened 31 Dec 09:59 at 118.17, stop 110.83788, target 132.83424: -2.1% so far
-- QNT long (RECLAIM A TP3) opened 31 Dec 09:59 at 118.17, stop 110.83788, target 140.16636: -2.1% so far
-- QNT long (RECLAIM B TP1) opened 31 Dec 09:59 at 118.17, stop 110.83788, target 125.50212: -2.1% so far
-- QNT long (RECLAIM B TP2) opened 31 Dec 09:59 at 118.17, stop 110.83788, target 132.83424: -2.1% so far
-- QNT long (RECLAIM B TP3) opened 31 Dec 09:59 at 118.17, stop 110.83788, target 140.16636: -2.1% so far
-- QNT long (RECLAIM C TP1) opened 31 Dec 09:59 at 118.17, stop 110.83788, target 125.50212: -2.1% so far
-- QNT long (RECLAIM C TP2) opened 31 Dec 09:59 at 118.17, stop 110.83788, target 132.83424: -2.1% so far
-- QNT long (RECLAIM C TP3) opened 31 Dec 09:59 at 118.17, stop 110.83788, target 140.16636: -2.1% so far
-- FRAX long (IN ZONE - WAIT) opened 31 Dec 09:59 at 0.2435, stop 0.21403571, target 0.28085: +4.1% so far
-- TRX long (CROSS A TP1) opened 31 Dec 17:49 at 0.2866, stop 0.28377857, target 0.28942143: +0.0% so far
-- TRX long (CROSS A TP2) opened 31 Dec 17:49 at 0.2866, stop 0.28377857, target 0.29224286: +0.0% so far
-- TRX long (CROSS A TP3) opened 31 Dec 17:49 at 0.2866, stop 0.28377857, target 0.29506429: +0.0% so far
-- TRX long (CROSS B TP1) opened 31 Dec 17:49 at 0.2866, stop 0.28377857, target 0.28942143: +0.0% so far
-- TRX long (CROSS B TP2) opened 31 Dec 17:49 at 0.2866, stop 0.28377857, target 0.29224286: +0.0% so far
-- TRX long (CROSS B TP3) opened 31 Dec 17:49 at 0.2866, stop 0.28377857, target 0.29506429: +0.0% so far
-- TRX long (CROSS C TP1) opened 31 Dec 17:49 at 0.2866, stop 0.28377857, target 0.28942143: +0.0% so far
-- TRX long (CROSS C TP2) opened 31 Dec 17:49 at 0.2866, stop 0.28377857, target 0.29224286: +0.0% so far
-- TRX long (CROSS C TP3) opened 31 Dec 17:49 at 0.2866, stop 0.28377857, target 0.29506429: +0.0% so far
-- AAVE long (CROSS A TP1) opened 31 Dec 17:49 at 93.28, stop 86.537143, target 100.02286: +2.7% so far
-- AAVE long (CROSS A TP2) opened 31 Dec 17:49 at 93.28, stop 86.537143, target 106.76571: +2.7% so far
-- AAVE long (CROSS A TP3) opened 31 Dec 17:49 at 93.28, stop 86.537143, target 113.50857: +2.7% so far
-- TAO long (BUY SIGNAL) opened 31 Dec 17:49 at 155.9, stop 151.68679, target 165.392: -1.4% so far
-- ALGO long (IN ZONE - WAIT) opened 31 Dec 17:49 at 0.11021, stop 0.10751036, target 0.1157025: +1.1% so far
-- AERO long (IN ZONE - WAIT) opened 31 Dec 17:49 at 0.4031, stop 0.3914, target 0.426875: +1.5% so far
+- GRASS long (BUY SIGNAL) opened 31 Dec 02:52 at 0.3431, stop 0.31519286, target 0.394025: -1.2% so far
+- QNT long (RECLAIM A TP1) opened 31 Dec 09:59 at 118.17, stop 110.83788, target 125.50212: -2.7% so far
+- QNT long (RECLAIM A TP2) opened 31 Dec 09:59 at 118.17, stop 110.83788, target 132.83424: -2.7% so far
+- QNT long (RECLAIM A TP3) opened 31 Dec 09:59 at 118.17, stop 110.83788, target 140.16636: -2.7% so far
+- QNT long (RECLAIM B TP1) opened 31 Dec 09:59 at 118.17, stop 110.83788, target 125.50212: -2.7% so far
+- QNT long (RECLAIM B TP2) opened 31 Dec 09:59 at 118.17, stop 110.83788, target 132.83424: -2.7% so far
+- QNT long (RECLAIM B TP3) opened 31 Dec 09:59 at 118.17, stop 110.83788, target 140.16636: -2.7% so far
+- QNT long (RECLAIM C TP1) opened 31 Dec 09:59 at 118.17, stop 110.83788, target 125.50212: -2.7% so far
+- QNT long (RECLAIM C TP2) opened 31 Dec 09:59 at 118.17, stop 110.83788, target 132.83424: -2.7% so far
+- QNT long (RECLAIM C TP3) opened 31 Dec 09:59 at 118.17, stop 110.83788, target 140.16636: -2.7% so far
+- FRAX long (IN ZONE - WAIT) opened 31 Dec 09:59 at 0.2435, stop 0.21403571, target 0.28085: +6.7% so far
+- AAVE long (CROSS A TP1) opened 31 Dec 17:49 at 93.28, stop 86.537143, target 100.02286: -2.5% so far
+- AAVE long (CROSS A TP2) opened 31 Dec 17:49 at 93.28, stop 86.537143, target 106.76571: -2.5% so far
+- AAVE long (CROSS A TP3) opened 31 Dec 17:49 at 93.28, stop 86.537143, target 113.50857: -2.5% so far
 - ALGN long (IN ZONE - WAIT) opened 31 Dec 17:49 at 141.03, stop 136.3125, target 150.86: +0.9% so far
 - LNT long (IN ZONE - WAIT) opened 31 Dec 17:49 at 69.434998, stop 68.453215, target 70.699999: +0.1% so far
 - BBY long (IN ZONE - WAIT) opened 31 Dec 17:49 at 92.550003, stop 88.529824, target 96.264999: +0.8% so far
@@ -898,29 +798,58 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - ULTA long (IN ZONE - WAIT) opened 31 Dec 17:49 at 581.72998, stop 555.54141, target 616.62251: +0.1% so far
 - VTRS long (IN ZONE - WAIT) opened 31 Dec 17:49 at 18.934999, stop 18.150892, target none: +0.4% so far
 - VMC long (IN ZONE - WAIT) opened 31 Dec 17:49 at 278.35501, stop 273.65965, target 284.728: +0.3% so far
-- TRX long (IN ZONE) opened 31 Dec 22:52 at 0.2864, stop 0.28228214, target 0.28732: +0.1% so far
-- ETH long (BUY SIGNAL) opened 31 Dec 22:52 at 1608.54, stop 1565.6316, target 1648.7533: +0.2% so far
-- QNT long (IN ZONE) opened 31 Dec 22:52 at 115.45, stop 112.67071, target 120.10667: +0.2% so far
-- LIT long (IN ZONE - WAIT) opened 31 Dec 22:52 at 2.4011, stop 2.3166143, target 2.5446667: +0.6% so far
-- BNB long (IN ZONE - WAIT) opened 01 Jan 03:26 at 465.93, stop 461.64393, target 473.60667: -0.7% so far
-- ETC long (IN ZONE - WAIT) opened 01 Jan 03:26 at 4.65, stop 4.4982143, target 4.8325: +2.4% so far
-- BGB long (IN ZONE) opened 01 Jan 03:26 at 1.20609, stop 1.1874729, target 1.2194433: +0.3% so far
-- ARB long (BUY SIGNAL) opened 01 Jan 03:26 at 0.09422, stop 0.092149643, target 0.096753333: +2.4% so far
-- SEI long (IN ZONE) opened 01 Jan 03:26 at 0.03009, stop 0.029711429, target 0.03114: +1.1% so far
-- VIRTUAL long (IN ZONE - WAIT) opened 01 Jan 03:26 at 0.2831, stop 0.27033571, target 0.3207: +2.9% so far
-- KITE long (BUY SIGNAL) opened 01 Jan 03:26 at 0.06738, stop 0.064894286, target 0.10051: -2.3% so far
-- PI long (CROSS A TP1) opened 01 Jan 11:42 at 0.06023, stop 0.057213929, target 0.063246071: -0.2% so far
-- PI long (CROSS A TP2) opened 01 Jan 11:42 at 0.06023, stop 0.057213929, target 0.066262143: -0.2% so far
-- PI long (CROSS A TP3) opened 01 Jan 11:42 at 0.06023, stop 0.057213929, target 0.069278214: -0.2% so far
-- PI long (CROSS C TP1) opened 01 Jan 11:42 at 0.06023, stop 0.057213929, target 0.063246071: -0.2% so far
-- PI long (CROSS C TP2) opened 01 Jan 11:42 at 0.06023, stop 0.057213929, target 0.066262143: -0.2% so far
-- PI long (CROSS C TP3) opened 01 Jan 11:42 at 0.06023, stop 0.057213929, target 0.069278214: -0.2% so far
-- SUI long (IN ZONE - WAIT) opened 01 Jan 11:42 at 0.56, stop 0.54866429, target 0.57815: -0.2% so far
-- PUMP long (IN ZONE - WAIT) opened 01 Jan 11:42 at 0.003698, stop 0.0036050714, target 0.004119: -0.2% so far
-- DOT long (BUY SIGNAL) opened 01 Jan 11:42 at 0.5413, stop 0.51384286, target 0.55886: -0.2% so far
-- ICP long (IN ZONE) opened 01 Jan 11:42 at 1.44, stop 1.4114286, target 1.4846: -0.2% so far
-- DRV long (IN ZONE) opened 01 Jan 11:42 at 0.3331, stop 0.325825, target 0.34294: -0.2% so far
-- PYTH long (BUY SIGNAL) opened 01 Jan 11:42 at 0.04003, stop 0.039128571, target 0.042913333: -0.2% so far
+- TRX long (IN ZONE) opened 31 Dec 22:52 at 0.2864, stop 0.28228214, target 0.28732: -1.5% so far
+- PI long (CROSS A TP1) opened 01 Jan 11:42 at 0.06023, stop 0.057213929, target 0.063246071: -3.4% so far
+- PI long (CROSS A TP2) opened 01 Jan 11:42 at 0.06023, stop 0.057213929, target 0.066262143: -3.4% so far
+- PI long (CROSS A TP3) opened 01 Jan 11:42 at 0.06023, stop 0.057213929, target 0.069278214: -3.4% so far
+- PI long (CROSS C TP1) opened 01 Jan 11:42 at 0.06023, stop 0.057213929, target 0.063246071: -3.4% so far
+- PI long (CROSS C TP2) opened 01 Jan 11:42 at 0.06023, stop 0.057213929, target 0.066262143: -3.4% so far
+- PI long (CROSS C TP3) opened 01 Jan 11:42 at 0.06023, stop 0.057213929, target 0.069278214: -3.4% so far
+- NIGHT long (BUY SIGNAL) opened 01 Jan 19:05 at 0.04231, stop 0.039738929, target 0.043886667: -3.1% so far
+- ALLE long (IN ZONE - WAIT) opened 01 Jan 19:05 at 180.2, stop 178.09214, target 183.42333: -0.2% so far
+- AEP long (IN ZONE - WAIT) opened 01 Jan 19:05 at 123.77, stop 122.76036, target 126.66: -0.2% so far
+- APH long (IN ZONE - WAIT) opened 01 Jan 19:05 at 76.040001, stop 74.581429, target 84.255: -0.2% so far
+- XYZ long (IN ZONE) opened 01 Jan 19:05 at 71.68, stop 70.050004, target 74.593669: -0.2% so far
+- BG long (BUY SIGNAL) opened 01 Jan 19:05 at 91.160004, stop 86.502855, target 94.380001: -0.2% so far
+- CMS long (IN ZONE - WAIT) opened 01 Jan 19:05 at 69.400002, stop 67.640359, target 71.127501: -0.2% so far
+- ECL long (IN ZONE - WAIT) opened 01 Jan 19:05 at 299.56, stop 291.01071, target 307.89499: -0.2% so far
+- ELV long (BUY SIGNAL) opened 01 Jan 19:05 at 391.07001, stop 385.61536, target 401.22666: -0.2% so far
+- EME long (IN ZONE) opened 01 Jan 19:05 at 672.33002, stop 652.79535, target 693.15399: -0.2% so far
+- ETR long (IN ZONE - WAIT) opened 01 Jan 19:05 at 104.55, stop 103.09608, target 107.454: -0.2% so far
+- ERIE long (IN ZONE - WAIT) opened 01 Jan 19:05 at 251.39, stop 243.74965, target 263.48: -0.2% so far
+- FDS long (IN ZONE - WAIT) opened 01 Jan 19:05 at 310.12, stop 294.91751, target 340.87: -0.2% so far
+- FAST long (IN ZONE - WAIT) opened 01 Jan 19:05 at 50.830002, stop 49.938214, target 52.994999: -0.2% so far
+- FRT long (IN ZONE - WAIT) opened 01 Jan 19:05 at 107.66, stop 105.88429, target 110.94: -0.2% so far
+- GPC long (IN ZONE - WAIT) opened 01 Jan 19:05 at 116.59, stop 114.86429, target 120.30375: -0.2% so far
+- HST long (IN ZONE - WAIT) opened 01 Jan 19:05 at 23.48, stop 23.176143, target 23.985001: -0.2% so far
+- IEX long (IN ZONE - WAIT) opened 01 Jan 19:05 at 225.67, stop 219.52036, target 231.57667: -0.2% so far
+- PODD long (BUY SIGNAL) opened 01 Jan 19:05 at 139.16, stop 135.98214, target 144.1525: -0.2% so far
+- LOW long (IN ZONE - WAIT) opened 01 Jan 19:05 at 212.71001, stop 208.21, target 220.79444: -0.2% so far
+- MTB long (IN ZONE - WAIT) opened 01 Jan 19:05 at 188.63, stop 184.12108, target 193.64: -0.2% so far
+- MAS long (IN ZONE - WAIT) opened 01 Jan 19:05 at 74.57, stop 73.37857, target 79.175003: -0.2% so far
+- MDLZ long (IN ZONE - WAIT) opened 01 Jan 19:05 at 62.790001, stop 62.041072, target 64.139999: -0.2% so far
+- PFE long (IN ZONE) opened 01 Jan 19:05 at 26.41, stop 26.100001, target 27.17: -0.2% so far
+- PCG long (IN ZONE - WAIT) opened 01 Jan 19:05 at 14.49, stop 14.085357, target 14.888333: -0.2% so far
+- PTC long (IN ZONE) opened 01 Jan 19:05 at 197.14, stop 194.48428, target 199.45: -0.2% so far
+- Q long (IN ZONE - WAIT) opened 01 Jan 19:05 at 105.47, stop 103.02196, target 112.54: -0.2% so far
+- PSA long (IN ZONE - WAIT) opened 01 Jan 19:05 at 316.56, stop 307.23429, target 321.23: -0.2% so far
+- REG long (IN ZONE - WAIT) opened 01 Jan 19:05 at 71.900002, stop 71.388212, target 73.284: -0.2% so far
+- STE long (IN ZONE - WAIT) opened 01 Jan 19:05 at 245.59, stop 240.66822, target 252.064: -0.2% so far
+- TEL long (IN ZONE - WAIT) opened 01 Jan 19:05 at 211.10001, stop 207.96179, target 221.679: -0.2% so far
+- YUM long (IN ZONE - WAIT) opened 01 Jan 19:05 at 163.78, stop 161.91786, target 169.0875: -0.2% so far
+- HYPE long (IN ZONE - WAIT) opened 02 Jan 00:39 at 69.1, stop 67.372857, target 71.423333: -1.0% so far
+- LINK long (IN ZONE - WAIT) opened 02 Jan 00:39 at 7.117, stop 7.0041071, target 7.335: -0.5% so far
+- CC long (IN ZONE) opened 02 Jan 00:39 at 0.09691, stop 0.092195357, target 0.104012: +0.7% so far
+- BCH long (IN ZONE - WAIT) opened 02 Jan 00:39 at 177.7, stop 175.00714, target 182.55: -0.9% so far
+- ATOM long (IN ZONE - WAIT) opened 02 Jan 00:39 at 0.885, stop 0.85896429, target 0.98814286: -0.5% so far
+- NEXO long (IN ZONE) opened 02 Jan 00:39 at 0.4962, stop 0.48635714, target 0.5043: -1.1% so far
+- TIA long (IN ZONE - WAIT) opened 02 Jan 00:39 at 0.2335, stop 0.22624286, target 0.24505714: -0.4% so far
+- SPX long (IN ZONE - WAIT) opened 02 Jan 00:39 at 0.2564, stop 0.24926071, target 0.2714: +0.3% so far
+- STABLE long (IN ZONE) opened 02 Jan 00:39 at 0.011346, stop 0.011065436, target 0.0124315: -2.3% so far
+- UNI long (IN ZONE - WAIT) opened 02 Jan 07:10 at 4.505, stop 4.4269286, target 4.62475: -0.2% so far
+- M long (IN ZONE - WAIT) opened 02 Jan 07:10 at 0.42161, stop 0.38627011, target 0.50784231: -0.2% so far
+- RAY long (IN ZONE - WAIT) opened 02 Jan 07:10 at 1.176, stop 1.1417071, target 1.2251833: -0.2% so far
+- XTZ long (IN ZONE) opened 02 Jan 07:10 at 0.1839, stop 0.18012143, target 0.19076667: -0.2% so far
 
 ## Every closed trade, by token
 
@@ -1014,7 +943,17 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 19 Dec 02:34 at 0.1346 -> 21 Dec 17:44 at 0.1257  -6.81% (-6.81$ per $100), held 2.6d, exit: stop
 - LONG BUY SIGNAL: 23 Dec 10:57 at 0.127 -> 24 Dec 16:49 at 0.13264  +4.24% (+4.24$ per $100), held 30h, exit: target
 - LONG IN ZONE - WAIT: 27 Dec 01:56 at 0.1268 -> 27 Dec 23:39 at 0.1232  -3.04% (-3.04$ per $100), held 22h, exit: stop
+- LONG RECLAIM A TP1: 31 Dec 02:52 at 0.1295 -> 02 Jan 00:38 at 0.1205  -7.15% (-7.15$ per $100), held 46h, exit: stop
+- LONG RECLAIM A TP2: 31 Dec 02:52 at 0.1295 -> 02 Jan 00:38 at 0.1205  -7.15% (-7.15$ per $100), held 46h, exit: stop
+- LONG RECLAIM A TP3: 31 Dec 02:52 at 0.1295 -> 02 Jan 00:38 at 0.1205  -7.15% (-7.15$ per $100), held 46h, exit: stop
+- LONG RECLAIM B TP1: 31 Dec 02:52 at 0.1295 -> 02 Jan 00:38 at 0.1205  -7.15% (-7.15$ per $100), held 46h, exit: stop
+- LONG RECLAIM B TP2: 31 Dec 02:52 at 0.1295 -> 02 Jan 00:38 at 0.1205  -7.15% (-7.15$ per $100), held 46h, exit: stop
+- LONG RECLAIM B TP3: 31 Dec 02:52 at 0.1295 -> 02 Jan 00:38 at 0.1205  -7.15% (-7.15$ per $100), held 46h, exit: stop
+- LONG RECLAIM C TP1: 31 Dec 02:52 at 0.1295 -> 02 Jan 00:38 at 0.1205  -7.15% (-7.15$ per $100), held 46h, exit: stop
+- LONG RECLAIM C TP2: 31 Dec 02:52 at 0.1295 -> 02 Jan 00:38 at 0.1205  -7.15% (-7.15$ per $100), held 46h, exit: stop
+- LONG RECLAIM C TP3: 31 Dec 02:52 at 0.1295 -> 02 Jan 00:38 at 0.1205  -7.15% (-7.15$ per $100), held 46h, exit: stop
 - LONG BUY SIGNAL: 31 Dec 02:52 at 0.1295 -> 31 Dec 17:49 at 0.1238  -4.60% (-4.60$ per $100), held 15h, exit: stop
+- LONG BUY SIGNAL: 01 Jan 19:05 at 0.1276 -> 02 Jan 00:38 at 0.1205  -5.76% (-5.76$ per $100), held 6h, exit: stop
 ### ADBE
 - LONG BUY SIGNAL: 16 Oct 15:06 at 250.895 -> 22 Oct 14:47 at 259.095  +3.07% (+3.07$ per $100), held 6.0d, exit: target
 - LONG BUY SIGNAL: 23 Oct 14:59 at 269.45499 -> 26 Oct 15:19 at 257.89001  -4.49% (-4.49$ per $100), held 3.1d, exit: stop
@@ -1074,6 +1013,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 20 Dec 00:09 at 0.4143 -> 21 Dec 01:45 at 0.4026  -3.02% (-3.02$ per $100), held 26h, exit: stop
 - LONG IN ZONE - WAIT: 23 Dec 03:41 at 0.3774 -> 25 Dec 08:29 at 0.41231667  +9.05% (+9.05$ per $100), held 2.2d, exit: target
 - LONG BUY SIGNAL: 26 Dec 14:18 at 0.4121 -> 28 Dec 03:20 at 0.3973  -3.79% (-3.79$ per $100), held 37h, exit: stop
+- LONG IN ZONE - WAIT: 31 Dec 17:49 at 0.4031 -> 02 Jan 00:38 at 0.3759  -6.95% (-6.95$ per $100), held 31h, exit: stop
 ### AES
 - LONG IN ZONE: 30 Oct 14:19 at 14.865 -> 13 Nov 14:41 at 14.92  +0.17% (+0.17$ per $100), held 14.0d, exit: time limit
 ### AFL
@@ -1156,6 +1096,9 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 24 Dec 21:41 at 0.11157 -> 25 Dec 15:57 at 0.10623  -4.99% (-4.99$ per $100), held 18h, exit: stop
 - LONG IN ZONE - WAIT: 26 Dec 22:40 at 0.10637 -> 27 Dec 23:39 at 0.10213  -4.19% (-4.19$ per $100), held 25h, exit: stop
 - LONG BUY SIGNAL: 29 Dec 04:15 at 0.11144 -> 30 Dec 08:31 at 0.115658  +3.58% (+3.58$ per $100), held 28h, exit: target
+- LONG IN ZONE - WAIT: 31 Dec 17:49 at 0.11021 -> 02 Jan 00:38 at 0.10477  -5.14% (-5.14$ per $100), held 31h, exit: stop
+### ALL
+- LONG BUY SIGNAL: 18 Dec 15:28 at 257.81 -> 01 Jan 19:05 at 262.09  +1.46% (+1.46$ per $100), held 14.2d, exit: time limit
 ### ALLE
 - LONG IN ZONE: 16 Oct 14:46 at 157.17999 -> 16 Oct 18:07 at 155.22  -1.45% (-1.45$ per $100), held 3h, exit: stop
 - LONG IN ZONE: 20 Oct 16:09 at 157.16991 -> 22 Oct 14:47 at 163.46  +3.80% (+3.80$ per $100), held 47h, exit: target
@@ -1313,6 +1256,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 24 Dec 09:31 at 0.11137 -> 26 Dec 18:57 at 0.10567  -5.32% (-5.32$ per $100), held 2.4d, exit: stop
 - LONG IN ZONE - WAIT: 27 Dec 19:58 at 0.10424 -> 27 Dec 23:39 at 0.10062  -3.67% (-3.67$ per $100), held 4h, exit: stop
 - LONG BUY SIGNAL: 30 Dec 01:31 at 0.09506 -> 30 Dec 22:21 at 0.09718  +2.03% (+2.03$ per $100), held 21h, exit: target
+- LONG BUY SIGNAL: 01 Jan 03:26 at 0.09422 -> 02 Jan 00:38 at 0.08829  -6.49% (-6.49$ per $100), held 21h, exit: stop
 ### ARE
 - LONG IN ZONE: 04 Nov 14:33 at 44.009998 -> 17 Nov 17:07 at 42.77  -3.02% (-3.02$ per $100), held 13.1d, exit: stop
 - LONG IN ZONE - WAIT: 02 Dec 18:35 at 39.790001 -> 07 Dec 15:53 at 38.439999  -3.59% (-3.59$ per $100), held 4.9d, exit: stop
@@ -1424,6 +1368,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 17 Dec 15:42 at 5.966 -> 21 Dec 23:49 at 5.734  -4.09% (-4.09$ per $100), held 4.3d, exit: stop
 - LONG IN ZONE: 23 Dec 22:18 at 5.833 -> 24 Dec 16:49 at 5.987  +2.44% (+2.44$ per $100), held 18h, exit: target
 - LONG IN ZONE - WAIT: 27 Dec 19:58 at 5.819 -> 27 Dec 23:39 at 5.693  -2.37% (-2.37$ per $100), held 4h, exit: stop
+- LONG IN ZONE - WAIT: 29 Dec 12:46 at 5.594 -> 02 Jan 00:38 at 5.323  -5.04% (-5.04$ per $100), held 3.5d, exit: stop
 ### AVGO
 - LONG IN ZONE - WAIT: 27 Oct 13:55 at 341.12 -> 30 Oct 14:18 at 328.19  -3.99% (-3.99$ per $100), held 3.0d, exit: stop
 - LONG BUY SIGNAL: 13 Nov 14:42 at 352.245 -> 16 Nov 15:57 at 333.91  -5.41% (-5.41$ per $100), held 3.1d, exit: stop
@@ -1435,6 +1380,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 03 Nov 15:24 at 185.91 -> 04 Nov 16:15 at 190.0825  +2.04% (+2.04$ per $100), held 25h, exit: target
 - LONG BUY SIGNAL: 05 Nov 16:29 at 190.205 -> 19 Nov 19:12 at 182.83501  -4.07% (-4.07$ per $100), held 14.1d, exit: time limit
 - LONG BUY SIGNAL: 25 Nov 19:17 at 191.77 -> 10 Dec 20:18 at 180.94501  -5.84% (-5.84$ per $100), held 15.0d, exit: stop
+- LONG IN ZONE - WAIT: 18 Dec 15:28 at 173.46249 -> 01 Jan 19:05 at 173.28  -0.31% (-0.31$ per $100), held 14.2d, exit: time limit
 ### AWK
 - LONG IN ZONE: 16 Oct 14:46 at 134.33 -> 22 Oct 15:20 at 137.431  +2.11% (+2.11$ per $100), held 6.0d, exit: target
 - LONG BUY SIGNAL: 23 Oct 15:31 at 142.39 -> 02 Nov 20:28 at 146.8625  +2.94% (+2.94$ per $100), held 10.2d, exit: target
@@ -1459,6 +1405,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE: 16 Nov 15:57 at 319.03 -> 19 Nov 19:12 at 312.815  -2.15% (-2.15$ per $100), held 3.1d, exit: stop
 - LONG IN ZONE - WAIT: 25 Nov 19:17 at 312.76999 -> 08 Dec 16:00 at 302.98001  -3.33% (-3.33$ per $100), held 12.9d, exit: stop
 - LONG IN ZONE - WAIT: 10 Dec 20:18 at 303.07999 -> 16 Dec 14:59 at 286.81  -5.57% (-5.57$ per $100), held 5.8d, exit: stop
+- LONG IN ZONE - WAIT: 17 Dec 20:00 at 298.67999 -> 01 Jan 19:05 at 298.79001  -0.16% (-0.16$ per $100), held 15.0d, exit: time limit
 ### AZO
 - LONG IN ZONE: 16 Oct 16:13 at 3136.49 -> 19 Oct 15:42 at 3078.3601  -2.05% (-2.05$ per $100), held 3.0d, exit: stop
 - LONG IN ZONE: 20 Oct 18:15 at 3148.4651 -> 22 Oct 16:55 at 3227.5999  +2.31% (+2.31$ per $100), held 47h, exit: target
@@ -1598,6 +1545,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG RECLAIM C TP3: 23 Dec 03:41 at 1.2222 -> 30 Dec 08:31 at 1.20422  -1.67% (-1.67$ per $100), held 7.2d, exit: time limit
 - LONG BUY SIGNAL: 24 Dec 16:50 at 1.25161 -> 27 Dec 23:39 at 1.21968  -2.75% (-2.75$ per $100), held 3.3d, exit: stop
 - LONG IN ZONE: 29 Dec 12:46 at 1.19636 -> 31 Dec 02:52 at 1.22043  +1.81% (+1.81$ per $100), held 38h, exit: target
+- LONG IN ZONE: 01 Jan 03:26 at 1.20609 -> 02 Jan 00:38 at 1.18219  -2.18% (-2.18$ per $100), held 21h, exit: stop
 ### BKNG
 - LONG BUY SIGNAL: 16 Oct 14:46 at 167.10001 -> 21 Oct 15:36 at 157.64  -5.86% (-5.86$ per $100), held 5.0d, exit: stop
 - LONG IN ZONE - WAIT: 22 Oct 15:55 at 162.6412 -> 23 Oct 14:59 at 157.795  -3.18% (-3.18$ per $100), held 23h, exit: stop
@@ -1608,6 +1556,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 26 Oct 13:40 at 55.369999 -> 03 Nov 20:54 at 52.959999  -4.55% (-4.55$ per $100), held 8.3d, exit: stop
 - LONG BUY SIGNAL: 05 Nov 14:34 at 49.66 -> 05 Nov 16:29 at 48.162998  -3.21% (-3.21$ per $100), held 2h, exit: stop
 - LONG BUY SIGNAL: 24 Nov 16:07 at 45.380001 -> 30 Nov 14:36 at 47.575001  +4.64% (+4.64$ per $100), held 5.9d, exit: target
+- LONG IN ZONE - WAIT: 18 Dec 15:28 at 46.875 -> 01 Jan 19:05 at 47.830002  +1.84% (+1.84$ per $100), held 14.2d, exit: time limit
 ### BLK
 - LONG BUY SIGNAL: 16 Oct 14:46 at 1145.125 -> 30 Oct 14:18 at 1154.755  +0.64% (+0.64$ per $100), held 14.0d, exit: time limit
 - LONG IN ZONE: 02 Nov 15:24 at 1172.99 -> 03 Nov 14:41 at 1155.0699  -1.73% (-1.73$ per $100), held 23h, exit: stop
@@ -1656,8 +1605,10 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG RECLAIM C TP3: 17 Dec 23:31 at 438.37 -> 25 Dec 01:53 at 464.7  +5.81% (+5.81$ per $100), held 7.1d, exit: time limit
 - LONG IN ZONE - WAIT: 26 Dec 07:18 at 463.61 -> 27 Dec 08:24 at 467.79  +0.70% (+0.70$ per $100), held 25h, exit: target
 - LONG BUY SIGNAL: 28 Dec 22:17 at 460.02 -> 31 Dec 02:52 at 467.79  +1.49% (+1.49$ per $100), held 2.2d, exit: target
+- LONG IN ZONE - WAIT: 01 Jan 03:26 at 465.93 -> 02 Jan 00:38 at 444.15  -4.87% (-4.87$ per $100), held 21h, exit: stop
 ### BNY
 - LONG IN ZONE - WAIT: 10 Dec 20:18 at 140.02 -> 16 Dec 14:59 at 133.765  -4.67% (-4.67$ per $100), held 5.8d, exit: stop
+- LONG IN ZONE - WAIT: 17 Dec 20:00 at 139.25999 -> 01 Jan 19:05 at 138.67999  -0.62% (-0.62$ per $100), held 15.0d, exit: time limit
 ### BP
 - LONG IN ZONE: 18 Nov 04:45 at 1.024 -> 19 Nov 10:48 at 0.9451  -7.91% (-7.91$ per $100), held 30h, exit: stop
 ### BR
@@ -1683,6 +1634,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 17 Dec 15:42 at 14.08 -> 18 Dec 02:40 at 13.73  -2.69% (-2.69$ per $100), held 11h, exit: stop
 - LONG BUY SIGNAL: 19 Dec 08:30 at 14.2 -> 20 Dec 04:56 at 13.79  -3.09% (-3.09$ per $100), held 20h, exit: stop
 - LONG BUY SIGNAL: 24 Dec 16:50 at 14.3 -> 28 Dec 03:20 at 13.75  -4.05% (-4.05$ per $100), held 3.4d, exit: stop
+- LONG BUY SIGNAL: 29 Dec 12:46 at 14.01 -> 02 Jan 00:38 at 13.52  -3.70% (-3.70$ per $100), held 3.5d, exit: stop
 ### BSX
 - LONG IN ZONE - WAIT: 28 Oct 14:52 at 42.139999 -> 04 Nov 14:32 at 46.055  +9.09% (+9.09$ per $100), held 7.0d, exit: target
 - LONG BUY SIGNAL: 05 Nov 14:34 at 46.080002 -> 05 Nov 17:31 at 44.564999  -3.49% (-3.49$ per $100), held 3h, exit: stop
@@ -1704,6 +1656,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 19 Dec 08:30 at 47277.95 -> 21 Dec 17:44 at 45005.83  -5.01% (-5.01$ per $100), held 2.4d, exit: stop
 - LONG IN ZONE: 22 Dec 23:48 at 48024.91 -> 24 Dec 16:49 at 48758.21  +1.33% (+1.33$ per $100), held 41h, exit: target
 - LONG IN ZONE - WAIT: 26 Dec 07:18 at 49034.91 -> 29 Dec 20:30 at 47926.98  -2.46% (-2.46$ per $100), held 3.6d, exit: stop
+- LONG BUY SIGNAL: 31 Dec 02:52 at 51055.6 -> 02 Jan 00:38 at 46708.12  -8.72% (-8.72$ per $100), held 46h, exit: stop
 ### BTT
 - LONG IN ZONE: 19 Oct 15:42 at 3.595e-07 -> 20 Oct 13:09 at 3.6683333e-07  +1.84% (+1.84$ per $100), held 22h, exit: target
 - LONG BUY SIGNAL: 21 Oct 13:14 at 3.843e-07 -> 21 Oct 20:17 at 3.8735e-07  +0.59% (+0.59$ per $100), held 7h, exit: target
@@ -1887,6 +1840,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE - WAIT: 03 Nov 16:18 at 130.81 -> 06 Nov 14:56 at 127.015  -3.10% (-3.10$ per $100), held 2.9d, exit: stop
 - LONG BUY SIGNAL: 19 Nov 19:13 at 139.605 -> 25 Nov 19:16 at 143.162  +2.35% (+2.35$ per $100), held 6.0d, exit: target
 - LONG IN ZONE: 27 Nov 20:16 at 146.98 -> 08 Dec 16:00 at 143.965  -2.25% (-2.25$ per $100), held 10.8d, exit: stop
+- LONG BUY SIGNAL: 17 Dec 20:00 at 144.245 -> 01 Jan 19:05 at 150.23  +3.95% (+3.95$ per $100), held 15.0d, exit: time limit
 ### CHTR
 - LONG IN ZONE: 02 Nov 14:31 at 111.825 -> 13 Nov 16:27 at 136.805  +22.14% (+22.14$ per $100), held 11.1d, exit: target
 - LONG BUY SIGNAL: 16 Nov 15:57 at 137.455 -> 25 Nov 19:16 at 145.91  +5.95% (+5.95$ per $100), held 9.1d, exit: target
@@ -1899,6 +1853,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE - WAIT: 21 Dec 17:45 at 259.875 -> 29 Dec 20:30 at 266.38888  +2.31% (+2.31$ per $100), held 8.1d, exit: target
 ### CINF
 - LONG IN ZONE: 16 Oct 15:06 at 169.69 -> 21 Oct 15:36 at 172.47  +1.44% (+1.44$ per $100), held 5.0d, exit: target
+- LONG IN ZONE - WAIT: 17 Dec 20:00 at 174.855 -> 01 Jan 19:05 at 179.13  +2.24% (+2.24$ per $100), held 15.0d, exit: time limit
 ### CL
 - LONG IN ZONE: 27 Oct 16:04 at 92.370003 -> 30 Oct 14:18 at 94.170002  +1.75% (+1.75$ per $100), held 2.9d, exit: target
 - LONG BUY SIGNAL: 03 Nov 16:18 at 95.790001 -> 04 Nov 15:21 at 97.83  +1.93% (+1.93$ per $100), held 23h, exit: target
@@ -2072,6 +2027,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 03 Nov 15:24 at 31.07 -> 04 Nov 16:15 at 33.31  +7.01% (+7.01$ per $100), held 25h, exit: target
 - LONG BUY SIGNAL: 05 Nov 16:29 at 31.530001 -> 19 Nov 19:12 at 29.27  -7.37% (-7.37$ per $100), held 14.1d, exit: stop
 - LONG IN ZONE: 27 Nov 20:16 at 34.919998 -> 02 Dec 18:35 at 32.540001  -7.02% (-7.02$ per $100), held 4.9d, exit: stop
+- LONG IN ZONE - WAIT: 18 Dec 15:28 at 31.059999 -> 01 Jan 19:05 at 30.91  -0.68% (-0.68$ per $100), held 14.2d, exit: time limit
 ### CSX
 - LONG BUY SIGNAL: 16 Oct 14:46 at 49.025002 -> 22 Oct 14:47 at 49.564999  +0.90% (+0.90$ per $100), held 6.0d, exit: target
 - LONG IN ZONE - WAIT: 19 Nov 19:13 at 50.185001 -> 02 Dec 18:35 at 51.870001  +3.16% (+3.16$ per $100), held 13.0d, exit: target
@@ -2138,6 +2094,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 ### DDOG
 - LONG BUY SIGNAL: 27 Oct 13:55 at 276.535 -> 29 Oct 15:15 at 263.905  -4.77% (-4.77$ per $100), held 2.1d, exit: stop
 - LONG IN ZONE - WAIT: 19 Nov 19:13 at 167.78 -> 03 Dec 19:59 at 194.09  +15.48% (+15.48$ per $100), held 14.0d, exit: time limit
+- LONG IN ZONE: 17 Dec 20:00 at 201.105 -> 01 Jan 19:05 at 200.73  -0.39% (-0.39$ per $100), held 15.0d, exit: time limit
 ### DECK
 - LONG IN ZONE - WAIT: 19 Nov 19:13 at 79.434998 -> 03 Dec 19:59 at 81.080002  +1.87% (+1.87$ per $100), held 14.0d, exit: time limit
 ### DG
@@ -2252,6 +2209,10 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG RECLAIM C TP3: 26 Dec 01:12 at 0.5591 -> 28 Dec 11:58 at 0.5167  -7.78% (-7.78$ per $100), held 2.4d, exit: stop
 - LONG BUY SIGNAL: 26 Dec 01:12 at 0.5591 -> 26 Dec 07:18 at 0.5451  -2.70% (-2.70$ per $100), held 6h, exit: stop
 - LONG BUY SIGNAL: 29 Dec 04:15 at 0.5247 -> 30 Dec 22:21 at 0.53675  +2.10% (+2.10$ per $100), held 42h, exit: target
+- LONG RECLAIM A TP1: 31 Dec 02:52 at 0.5514 -> 02 Jan 00:38 at 0.5035  -8.89% (-8.89$ per $100), held 46h, exit: stop
+- LONG RECLAIM A TP2: 31 Dec 02:52 at 0.5514 -> 02 Jan 00:38 at 0.5035  -8.89% (-8.89$ per $100), held 46h, exit: stop
+- LONG RECLAIM A TP3: 31 Dec 02:52 at 0.5514 -> 02 Jan 00:38 at 0.5035  -8.89% (-8.89$ per $100), held 46h, exit: stop
+- LONG BUY SIGNAL: 01 Jan 11:42 at 0.5413 -> 02 Jan 00:38 at 0.5035  -7.18% (-7.18$ per $100), held 13h, exit: stop
 ### DOV
 - LONG BUY SIGNAL: 19 Oct 15:09 at 195.8 -> 26 Oct 13:39 at 199.79333  +1.84% (+1.84$ per $100), held 7.0d, exit: target
 - LONG BUY SIGNAL: 02 Nov 14:31 at 212.86 -> 16 Nov 15:57 at 208.27  -2.36% (-2.36$ per $100), held 14.1d, exit: time limit
@@ -2264,6 +2225,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE: 26 Oct 13:40 at 33.419998 -> 04 Nov 17:04 at 32.555  -2.79% (-2.79$ per $100), held 9.1d, exit: stop
 - LONG IN ZONE: 05 Nov 18:58 at 32.145 -> 19 Nov 19:12 at 30.299999  -5.94% (-5.94$ per $100), held 14.0d, exit: stop
 - LONG IN ZONE - WAIT: 08 Dec 16:01 at 28.325001 -> 10 Dec 20:18 at 27.165001  -4.30% (-4.30$ per $100), held 2.2d, exit: stop
+- LONG IN ZONE - WAIT: 18 Dec 15:28 at 25.860001 -> 01 Jan 19:05 at 26.389999  +1.85% (+1.85$ per $100), held 14.2d, exit: time limit
 ### DPZ
 - LONG BUY SIGNAL: 16 Oct 14:46 at 304.64999 -> 30 Oct 14:18 at 312.745  +2.46% (+2.46$ per $100), held 14.0d, exit: time limit
 - LONG IN ZONE: 02 Nov 14:31 at 315.95999 -> 04 Nov 14:32 at 327.785  +3.54% (+3.54$ per $100), held 2.0d, exit: target
@@ -2291,6 +2253,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 13 Dec 23:27 at 0.3026 -> 14 Dec 10:57 at 0.2952  -2.65% (-2.65$ per $100), held 12h, exit: stop
 - LONG IN ZONE: 16 Dec 03:52 at 0.3151 -> 16 Dec 22:34 at 0.3068  -2.83% (-2.83$ per $100), held 19h, exit: stop
 - LONG BUY SIGNAL: 24 Dec 09:31 at 0.3305 -> 25 Dec 15:57 at 0.3244  -2.05% (-2.05$ per $100), held 30h, exit: stop
+- LONG IN ZONE: 01 Jan 11:42 at 0.3331 -> 02 Jan 00:38 at 0.3185  -4.58% (-4.58$ per $100), held 13h, exit: stop
 ### DTE
 - LONG IN ZONE: 26 Oct 13:40 at 132.27 -> 29 Oct 19:51 at 134.3275  +1.36% (+1.36$ per $100), held 3.3d, exit: target
 - LONG BUY SIGNAL: 30 Oct 19:54 at 135.25 -> 04 Nov 19:37 at 136.70166  +0.87% (+0.87$ per $100), held 5.0d, exit: target
@@ -2453,6 +2416,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 05 Nov 18:10 at 269.72501 -> 19 Nov 19:12 at 269.95001  -0.12% (-0.12$ per $100), held 14.0d, exit: time limit
 - LONG BUY SIGNAL: 26 Nov 20:09 at 279.20999 -> 10 Dec 20:18 at 269.80499  -3.57% (-3.57$ per $100), held 14.0d, exit: stop
 - LONG BUY SIGNAL: 16 Dec 14:59 at 270.26001 -> 23 Dec 17:48 at 277.03556  +2.31% (+2.31$ per $100), held 7.1d, exit: target
+- LONG BUY SIGNAL: 25 Dec 15:58 at 282.10001 -> 01 Jan 19:05 at 271.70001  -3.89% (-3.89$ per $100), held 7.1d, exit: stop
 ### ETC
 - LONG BUY SIGNAL: 16 Oct 00:37 at 8 -> 16 Oct 19:23 at 7.88  -1.70% (-1.70$ per $100), held 19h, exit: stop
 - LONG IN ZONE - WAIT: 17 Oct 19:25 at 7.82 -> 18 Oct 15:42 at 7.63  -2.63% (-2.63$ per $100), held 20h, exit: stop
@@ -2482,6 +2446,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG RECLAIM C TP3: 17 Dec 20:00 at 4.8 -> 24 Dec 21:41 at 4.94  +2.72% (+2.72$ per $100), held 7.1d, exit: time limit
 - LONG BUY SIGNAL: 22 Dec 04:26 at 4.85 -> 28 Dec 11:58 at 4.68  -3.71% (-3.71$ per $100), held 6.3d, exit: stop
 - LONG IN ZONE: 30 Dec 16:29 at 4.68 -> 31 Dec 02:52 at 4.8325  +3.06% (+3.06$ per $100), held 10h, exit: target
+- LONG IN ZONE - WAIT: 01 Jan 03:26 at 4.65 -> 02 Jan 00:38 at 4.49  -3.64% (-3.64$ per $100), held 21h, exit: stop
 ### ETH
 - LONG BUY SIGNAL: 16 Oct 00:37 at 2442.01 -> 17 Oct 22:53 at 2381.48  -2.68% (-2.68$ per $100), held 46h, exit: stop
 - LONG IN ZONE - WAIT: 18 Oct 23:43 at 2396.6 -> 19 Oct 10:36 at 2437.08  +1.49% (+1.49$ per $100), held 11h, exit: target
@@ -2513,6 +2478,16 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 19 Dec 08:30 at 1579.6 -> 21 Dec 17:44 at 1481.77  -6.39% (-6.39$ per $100), held 2.4d, exit: stop
 - LONG IN ZONE: 22 Dec 23:48 at 1549.74 -> 27 Dec 19:58 at 1601.074  +3.11% (+3.11$ per $100), held 4.8d, exit: target
 - LONG BUY SIGNAL: 28 Dec 22:17 at 1556.92 -> 30 Dec 22:21 at 1585.3167  +1.62% (+1.62$ per $100), held 2.0d, exit: target
+- LONG CROSS A TP1: 31 Dec 09:59 at 1634.35 -> 02 Jan 00:38 at 1532.04  -6.46% (-6.46$ per $100), held 39h, exit: stop
+- LONG CROSS A TP2: 31 Dec 09:59 at 1634.35 -> 02 Jan 00:38 at 1532.04  -6.46% (-6.46$ per $100), held 39h, exit: stop
+- LONG CROSS A TP3: 31 Dec 09:59 at 1634.35 -> 02 Jan 00:38 at 1532.04  -6.46% (-6.46$ per $100), held 39h, exit: stop
+- LONG CROSS B TP1: 31 Dec 09:59 at 1634.35 -> 02 Jan 00:38 at 1532.04  -6.46% (-6.46$ per $100), held 39h, exit: stop
+- LONG CROSS B TP2: 31 Dec 09:59 at 1634.35 -> 02 Jan 00:38 at 1532.04  -6.46% (-6.46$ per $100), held 39h, exit: stop
+- LONG CROSS B TP3: 31 Dec 09:59 at 1634.35 -> 02 Jan 00:38 at 1532.04  -6.46% (-6.46$ per $100), held 39h, exit: stop
+- LONG CROSS C TP1: 31 Dec 09:59 at 1634.35 -> 02 Jan 00:38 at 1532.04  -6.46% (-6.46$ per $100), held 39h, exit: stop
+- LONG CROSS C TP2: 31 Dec 09:59 at 1634.35 -> 02 Jan 00:38 at 1532.04  -6.46% (-6.46$ per $100), held 39h, exit: stop
+- LONG CROSS C TP3: 31 Dec 09:59 at 1634.35 -> 02 Jan 00:38 at 1532.04  -6.46% (-6.46$ per $100), held 39h, exit: stop
+- LONG BUY SIGNAL: 31 Dec 22:52 at 1608.54 -> 02 Jan 00:38 at 1532.04  -4.96% (-4.96$ per $100), held 26h, exit: stop
 ### ETHFI
 - LONG BUY SIGNAL: 16 Oct 00:37 at 0.6726 -> 21 Oct 12:15 at 0.72433333  +7.49% (+7.49$ per $100), held 5.5d, exit: target
 - LONG BUY SIGNAL: 22 Oct 14:48 at 0.6692 -> 22 Oct 17:56 at 0.655  -2.32% (-2.32$ per $100), held 3h, exit: stop
@@ -2613,6 +2588,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 12 Nov 14:34 at 323.23001 -> 24 Nov 16:07 at 306.17001  -5.48% (-5.48$ per $100), held 12.1d, exit: stop
 - LONG IN ZONE: 26 Nov 20:09 at 308.87 -> 02 Dec 18:35 at 321.45003  +3.87% (+3.87$ per $100), held 5.9d, exit: target
 - LONG IN ZONE: 08 Dec 16:01 at 304.98499 -> 16 Dec 14:59 at 289.185  -5.38% (-5.38$ per $100), held 8.0d, exit: stop
+- LONG IN ZONE: 18 Dec 15:28 at 302.48999 -> 01 Jan 19:05 at 308.42001  +1.76% (+1.76$ per $100), held 14.2d, exit: time limit
 ### FDXF
 - LONG IN ZONE - WAIT: 21 Oct 15:05 at 108.29 -> 04 Nov 14:32 at 133.125  +22.73% (+22.73$ per $100), held 14.0d, exit: time limit
 ### FE
@@ -2676,6 +2652,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE - WAIT: 08 Nov 04:01 at 0.7783 -> 08 Nov 14:20 at 0.7635  -2.10% (-2.10$ per $100), held 10h, exit: stop
 - LONG IN ZONE - WAIT: 12 Nov 14:34 at 0.7398 -> 13 Nov 22:31 at 0.7067  -4.67% (-4.67$ per $100), held 32h, exit: stop
 - LONG BUY SIGNAL: 17 Dec 08:57 at 0.4131 -> 31 Dec 09:59 at 0.4584  +10.77% (+10.77$ per $100), held 14.0d, exit: time limit
+- LONG BUY SIGNAL: 01 Jan 19:05 at 0.4477 -> 02 Jan 00:38 at 0.4228  -5.76% (-5.76$ per $100), held 6h, exit: stop
 ### FISV
 - LONG IN ZONE: 22 Oct 15:20 at 49.5797 -> 26 Oct 16:15 at 48.665001  -2.04% (-2.04$ per $100), held 4.1d, exit: stop
 - LONG IN ZONE: 03 Nov 19:25 at 59.154999 -> 19 Nov 19:12 at 56.834999  -4.12% (-4.12$ per $100), held 16.0d, exit: stop
@@ -2745,6 +2722,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE: 20 Oct 15:34 at 58.314999 -> 23 Oct 16:08 at 60.498645  +3.54% (+3.54$ per $100), held 3.0d, exit: target
 - LONG BUY SIGNAL: 26 Oct 13:40 at 60.52 -> 28 Oct 14:03 at 62.491221  +3.06% (+3.06$ per $100), held 2.0d, exit: target
 - LONG BUY SIGNAL: 29 Oct 14:23 at 64.504997 -> 12 Nov 14:34 at 68.199997  +5.53% (+5.53$ per $100), held 14.0d, exit: time limit
+- LONG IN ZONE: 17 Dec 20:00 at 63.415001 -> 01 Jan 19:05 at 63.299999  -0.38% (-0.38$ per $100), held 15.0d, exit: time limit
 ### GD
 - LONG IN ZONE: 16 Oct 15:06 at 343.81741 -> 19 Oct 15:42 at 340.63  -1.13% (-1.13$ per $100), held 3.0d, exit: stop
 - LONG BUY SIGNAL: 20 Oct 19:08 at 344.38501 -> 26 Oct 13:39 at 352.715  +2.22% (+2.22$ per $100), held 5.8d, exit: target
@@ -2771,12 +2749,14 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 03 Nov 15:24 at 79.889999 -> 04 Nov 14:32 at 82.32  +2.84% (+2.84$ per $100), held 23h, exit: target
 - LONG BUY SIGNAL: 05 Nov 15:28 at 85.144997 -> 19 Nov 19:12 at 81.699997  -4.25% (-4.25$ per $100), held 14.2d, exit: time limit
 - LONG IN ZONE - WAIT: 24 Nov 16:07 at 82.300003 -> 10 Dec 20:18 at 77.610001  -5.90% (-5.90$ per $100), held 16.2d, exit: stop
+- LONG BUY SIGNAL: 18 Dec 15:28 at 78.370003 -> 01 Jan 19:05 at 79.07  +0.69% (+0.69$ per $100), held 14.2d, exit: time limit
 ### GEN
 - LONG IN ZONE: 16 Oct 14:46 at 25.065001 -> 16 Oct 16:13 at 24.5  -2.45% (-2.45$ per $100), held 1h, exit: stop
 - LONG IN ZONE: 22 Oct 17:22 at 25.115 -> 26 Oct 15:19 at 24.48  -2.73% (-2.73$ per $100), held 4.0d, exit: stop
 - LONG IN ZONE: 29 Oct 14:23 at 27.035 -> 30 Oct 14:18 at 28.22  +4.18% (+4.18$ per $100), held 24h, exit: target
 - LONG BUY SIGNAL: 04 Nov 14:33 at 30.445 -> 19 Nov 19:12 at 30.15  -1.17% (-1.17$ per $100), held 15.2d, exit: time limit
 - LONG IN ZONE - WAIT: 25 Nov 19:17 at 30.610001 -> 04 Dec 19:08 at 31.794  +3.67% (+3.67$ per $100), held 9.0d, exit: target
+- LONG BUY SIGNAL: 18 Dec 15:28 at 32.060001 -> 01 Jan 19:05 at 34.59  +7.69% (+7.69$ per $100), held 14.2d, exit: time limit
 ### GEV
 - LONG BUY SIGNAL: 19 Oct 18:16 at 915.84039 -> 22 Oct 14:47 at 859.92999  -6.30% (-6.30$ per $100), held 2.9d, exit: stop
 - LONG IN ZONE: 26 Oct 15:20 at 853.35681 -> 29 Oct 14:22 at 904.71334  +5.82% (+5.82$ per $100), held 3.0d, exit: target
@@ -3039,6 +3019,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG RECLAIM C TP3: 20 Dec 22:52 at 1.306e-06 -> 27 Dec 23:39 at 1.309e-06  +0.03% (+0.03$ per $100), held 7.0d, exit: time limit
 - LONG BUY SIGNAL: 22 Dec 19:04 at 1.292e-06 -> 23 Dec 03:41 at 1.3095e-06  +1.15% (+1.15$ per $100), held 9h, exit: target
 - LONG BUY SIGNAL: 24 Dec 09:31 at 1.311e-06 -> 28 Dec 22:17 at 1.298e-06  -1.19% (-1.19$ per $100), held 4.5d, exit: stop
+- LONG IN ZONE: 30 Dec 08:31 at 1.309e-06 -> 02 Jan 07:10 at 1.295e-06  -1.27% (-1.27$ per $100), held 2.9d, exit: stop
 ### HUBB
 - LONG IN ZONE - WAIT: 22 Oct 14:48 at 437.13501 -> 26 Oct 13:39 at 453.14167  +3.46% (+3.46$ per $100), held 4.0d, exit: target
 - LONG BUY SIGNAL: 27 Oct 13:55 at 436.39499 -> 30 Oct 15:09 at 425.80499  -2.63% (-2.63$ per $100), held 3.1d, exit: stop
@@ -3132,6 +3113,10 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE: 26 Dec 01:12 at 1.481 -> 26 Dec 07:18 at 1.427  -3.85% (-3.85$ per $100), held 6h, exit: stop
 - LONG BUY SIGNAL: 27 Dec 08:24 at 1.435 -> 28 Dec 11:58 at 1.368  -4.87% (-4.87$ per $100), held 28h, exit: stop
 - LONG BUY SIGNAL: 30 Dec 16:29 at 1.412 -> 31 Dec 02:52 at 1.439  +1.71% (+1.71$ per $100), held 10h, exit: target
+- LONG RECLAIM A TP1: 31 Dec 02:52 at 1.455 -> 02 Jan 00:38 at 1.323  -9.27% (-9.27$ per $100), held 46h, exit: stop
+- LONG RECLAIM A TP2: 31 Dec 02:52 at 1.455 -> 02 Jan 00:38 at 1.323  -9.27% (-9.27$ per $100), held 46h, exit: stop
+- LONG RECLAIM A TP3: 31 Dec 02:52 at 1.455 -> 02 Jan 00:38 at 1.323  -9.27% (-9.27$ per $100), held 46h, exit: stop
+- LONG IN ZONE: 01 Jan 11:42 at 1.44 -> 02 Jan 00:38 at 1.323  -8.33% (-8.33$ per $100), held 13h, exit: stop
 ### IDXX
 - LONG BUY SIGNAL: 16 Oct 14:46 at 559.39502 -> 30 Oct 14:18 at 568  +1.34% (+1.34$ per $100), held 14.0d, exit: time limit
 - LONG IN ZONE: 02 Nov 14:31 at 626.89502 -> 02 Nov 17:22 at 656.23667  +4.48% (+4.48$ per $100), held 3h, exit: target
@@ -3249,6 +3234,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 23 Oct 14:59 at 276.75 -> 06 Nov 14:56 at 281.56009  +1.54% (+1.54$ per $100), held 14.0d, exit: time limit
 - LONG IN ZONE - WAIT: 19 Nov 19:13 at 277.19751 -> 03 Dec 19:59 at 284.58499  +2.47% (+2.47$ per $100), held 14.0d, exit: time limit
 - LONG IN ZONE - WAIT: 10 Dec 20:18 at 277.13 -> 16 Dec 14:59 at 263.79999  -5.01% (-5.01$ per $100), held 5.8d, exit: stop
+- LONG BUY SIGNAL: 18 Dec 15:28 at 275.26001 -> 01 Jan 19:05 at 272.76999  -1.10% (-1.10$ per $100), held 14.2d, exit: time limit
 ### IVZ
 - LONG BUY SIGNAL: 16 Oct 16:41 at 28.555 -> 30 Oct 15:54 at 27.719999  -3.12% (-3.12$ per $100), held 14.0d, exit: time limit
 - LONG BUY SIGNAL: 05 Nov 14:34 at 29.49 -> 05 Nov 15:28 at 27.709999  -6.24% (-6.24$ per $100), held <1h, exit: stop
@@ -3261,6 +3247,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 30 Oct 15:55 at 154.80499 -> 05 Nov 20:29 at 147.005  -5.24% (-5.24$ per $100), held 6.2d, exit: stop
 - LONG BUY SIGNAL: 12 Nov 15:33 at 157.64 -> 25 Nov 19:16 at 145.2  -8.09% (-8.09$ per $100), held 13.2d, exit: stop
 - LONG IN ZONE: 02 Dec 18:35 at 151.74319 -> 16 Dec 14:59 at 141.36  -7.04% (-7.04$ per $100), held 13.8d, exit: stop
+- LONG IN ZONE: 17 Dec 20:00 at 144.205 -> 01 Jan 19:05 at 142.7  -1.24% (-1.24$ per $100), held 15.0d, exit: time limit
 ### JBHT
 - LONG BUY SIGNAL: 16 Oct 15:06 at 233.71001 -> 16 Oct 16:41 at 227.17999  -2.99% (-2.99$ per $100), held 2h, exit: stop
 - LONG IN ZONE - WAIT: 22 Oct 15:20 at 231.99001 -> 23 Oct 14:59 at 225.11  -3.17% (-3.17$ per $100), held 24h, exit: stop
@@ -3358,6 +3345,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG RECLAIM C TP1: 17 Dec 15:42 at 0.197 -> 24 Dec 16:49 at 0.2024  +2.54% (+2.54$ per $100), held 7.0d, exit: time limit
 - LONG RECLAIM C TP2: 17 Dec 15:42 at 0.197 -> 24 Dec 16:49 at 0.2024  +2.54% (+2.54$ per $100), held 7.0d, exit: time limit
 - LONG RECLAIM C TP3: 17 Dec 15:42 at 0.197 -> 24 Dec 16:49 at 0.2024  +2.54% (+2.54$ per $100), held 7.0d, exit: time limit
+- LONG IN ZONE: 28 Dec 11:58 at 0.1872 -> 02 Jan 00:38 at 0.1824  -2.76% (-2.76$ per $100), held 4.5d, exit: stop
 ### KAIA
 - LONG IN ZONE: 18 Dec 15:28 at 0.02716 -> 21 Dec 07:57 at 0.02567  -5.69% (-5.69$ per $100), held 2.7d, exit: stop
 ### KAS
@@ -3433,6 +3421,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 16 Oct 14:46 at 34.549999 -> 30 Oct 14:18 at 35.855  +3.58% (+3.58$ per $100), held 14.0d, exit: time limit
 - LONG BUY SIGNAL: 05 Nov 17:32 at 36.955002 -> 19 Nov 19:12 at 34.389999  -7.14% (-7.14$ per $100), held 14.1d, exit: stop
 - LONG BUY SIGNAL: 24 Nov 16:07 at 36.165001 -> 10 Dec 20:18 at 32.884998  -9.27% (-9.27$ per $100), held 16.2d, exit: stop
+- LONG IN ZONE - WAIT: 18 Dec 15:28 at 33.365002 -> 01 Jan 19:05 at 33.009998  -1.26% (-1.26$ per $100), held 14.2d, exit: time limit
 ### KEY
 - LONG IN ZONE: 16 Oct 17:11 at 20.059999 -> 20 Oct 15:03 at 20.586667  +2.43% (+2.43$ per $100), held 3.9d, exit: target
 - LONG BUY SIGNAL: 21 Oct 15:05 at 20.950001 -> 26 Oct 13:39 at 21.2  +0.99% (+0.99$ per $100), held 5.0d, exit: target
@@ -3455,11 +3444,13 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 12 Nov 14:34 at 24.299999 -> 16 Nov 15:57 at 25.174445  +3.40% (+3.40$ per $100), held 4.1d, exit: target
 - LONG IN ZONE: 17 Nov 17:08 at 25.2901 -> 25 Nov 19:16 at 26.312  +3.84% (+3.84$ per $100), held 8.1d, exit: target
 - LONG IN ZONE: 02 Dec 18:35 at 25.434999 -> 16 Dec 14:59 at 23.415001  -8.14% (-8.14$ per $100), held 13.8d, exit: stop
+- LONG BUY SIGNAL: 18 Dec 15:28 at 23.700001 -> 01 Jan 19:05 at 24.07  +1.36% (+1.36$ per $100), held 14.2d, exit: time limit
 ### KIM
 - LONG IN ZONE: 16 Oct 15:06 at 23.01 -> 19 Oct 15:09 at 22.719999  -1.46% (-1.46$ per $100), held 3.0d, exit: stop
 - LONG IN ZONE: 20 Oct 15:34 at 23.055 -> 21 Oct 20:17 at 22.735001  -1.59% (-1.59$ per $100), held 29h, exit: stop
 - LONG BUY SIGNAL: 23 Oct 14:59 at 23.559999 -> 29 Oct 15:15 at 23.915  +1.31% (+1.31$ per $100), held 6.1d, exit: target
 - LONG BUY SIGNAL: 02 Nov 15:24 at 24.73 -> 05 Nov 14:33 at 25.936666  +4.68% (+4.68$ per $100), held 3.0d, exit: target
+- LONG BUY SIGNAL: 25 Dec 15:58 at 25.040001 -> 01 Jan 19:05 at 24.43  -2.64% (-2.64$ per $100), held 7.1d, exit: stop
 ### KITE
 - LONG IN ZONE: 02 Nov 10:35 at 0.11938 -> 02 Nov 16:24 at 0.11449  -4.30% (-4.30$ per $100), held 6h, exit: stop
 - LONG IN ZONE: 03 Nov 17:55 at 0.12055 -> 04 Nov 03:14 at 0.11637  -3.67% (-3.67$ per $100), held 9h, exit: stop
@@ -3470,6 +3461,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE - WAIT: 01 Dec 23:44 at 0.11504 -> 02 Dec 18:35 at 0.1095  -5.02% (-5.02$ per $100), held 19h, exit: stop
 - LONG BUY SIGNAL: 09 Dec 13:44 at 0.10325 -> 10 Dec 20:18 at 0.111134  +7.44% (+7.44$ per $100), held 31h, exit: target
 - LONG BUY SIGNAL: 29 Dec 04:15 at 0.06647 -> 29 Dec 20:30 at 0.06454  -3.10% (-3.10$ per $100), held 16h, exit: stop
+- LONG BUY SIGNAL: 01 Jan 03:26 at 0.06738 -> 01 Jan 19:05 at 0.06411  -5.05% (-5.05$ per $100), held 16h, exit: stop
 ### KKR
 - LONG BUY SIGNAL: 16 Oct 14:46 at 89.190002 -> 29 Oct 14:22 at 94.126666  +5.33% (+5.33$ per $100), held 13.0d, exit: target
 - LONG BUY SIGNAL: 30 Oct 17:54 at 94.43 -> 02 Nov 15:24 at 97.863335  +3.44% (+3.44$ per $100), held 2.9d, exit: target
@@ -3520,6 +3512,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 28 Oct 03:43 at 0.3771 -> 29 Oct 02:20 at 0.3655  -3.28% (-3.28$ per $100), held 23h, exit: stop
 - LONG IN ZONE - WAIT: 28 Dec 11:58 at 0.2092 -> 29 Dec 04:15 at 0.2144  +2.29% (+2.29$ per $100), held 16h, exit: target
 - LONG BUY SIGNAL: 30 Dec 08:31 at 0.2252 -> 31 Dec 17:49 at 0.2134  -5.44% (-5.44$ per $100), held 33h, exit: stop
+- LONG BUY SIGNAL: 01 Jan 19:05 at 0.2242 -> 02 Jan 00:38 at 0.2111  -6.04% (-6.04$ per $100), held 6h, exit: stop
 ### LDOS
 - LONG IN ZONE: 22 Oct 14:48 at 132.13 -> 26 Oct 13:39 at 137.23  +3.66% (+3.66$ per $100), held 4.0d, exit: target
 - LONG IN ZONE: 30 Oct 14:19 at 142.12 -> 03 Nov 14:41 at 131.38  -7.76% (-7.76$ per $100), held 4.0d, exit: stop
@@ -3615,6 +3608,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG CROSS C TP1: 26 Dec 18:57 at 2.5685 -> 30 Dec 08:31 at 2.2013  -14.50% (-14.50$ per $100), held 3.6d, exit: stop
 - LONG CROSS C TP2: 26 Dec 18:57 at 2.5685 -> 30 Dec 08:31 at 2.2013  -14.50% (-14.50$ per $100), held 3.6d, exit: stop
 - LONG CROSS C TP3: 26 Dec 18:57 at 2.5685 -> 30 Dec 08:31 at 2.2013  -14.50% (-14.50$ per $100), held 3.6d, exit: stop
+- LONG IN ZONE - WAIT: 31 Dec 22:52 at 2.4011 -> 02 Jan 00:38 at 2.2868  -4.96% (-4.96$ per $100), held 26h, exit: stop
 ### LITE
 - LONG IN ZONE - WAIT: 22 Oct 14:48 at 793.70502 -> 27 Oct 16:03 at 869.46249  +9.34% (+9.34$ per $100), held 5.1d, exit: target
 - LONG IN ZONE - WAIT: 02 Nov 15:24 at 752.4801 -> 02 Nov 18:59 at 693.5  -8.04% (-8.04$ per $100), held 4h, exit: stop
@@ -3667,6 +3661,15 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE - WAIT: 21 Dec 07:57 at 42.52 -> 21 Dec 17:44 at 41.47  -2.67% (-2.67$ per $100), held 10h, exit: stop
 - LONG IN ZONE - WAIT: 23 Dec 03:41 at 41.39 -> 27 Dec 15:31 at 42.6875  +2.93% (+2.93$ per $100), held 4.5d, exit: target
 - LONG IN ZONE - WAIT: 28 Dec 22:17 at 39.54 -> 31 Dec 02:52 at 40.8625  +3.14% (+3.14$ per $100), held 2.2d, exit: target
+- LONG RECLAIM A TP1: 31 Dec 09:59 at 41.45 -> 02 Jan 00:38 at 38.56  -7.17% (-7.17$ per $100), held 39h, exit: stop
+- LONG RECLAIM A TP2: 31 Dec 09:59 at 41.45 -> 02 Jan 00:38 at 38.56  -7.17% (-7.17$ per $100), held 39h, exit: stop
+- LONG RECLAIM A TP3: 31 Dec 09:59 at 41.45 -> 02 Jan 00:38 at 38.56  -7.17% (-7.17$ per $100), held 39h, exit: stop
+- LONG RECLAIM B TP1: 31 Dec 09:59 at 41.45 -> 02 Jan 00:38 at 38.56  -7.17% (-7.17$ per $100), held 39h, exit: stop
+- LONG RECLAIM B TP2: 31 Dec 09:59 at 41.45 -> 02 Jan 00:38 at 38.56  -7.17% (-7.17$ per $100), held 39h, exit: stop
+- LONG RECLAIM B TP3: 31 Dec 09:59 at 41.45 -> 02 Jan 00:38 at 38.56  -7.17% (-7.17$ per $100), held 39h, exit: stop
+- LONG RECLAIM C TP1: 31 Dec 09:59 at 41.45 -> 02 Jan 00:38 at 38.56  -7.17% (-7.17$ per $100), held 39h, exit: stop
+- LONG RECLAIM C TP2: 31 Dec 09:59 at 41.45 -> 02 Jan 00:38 at 38.56  -7.17% (-7.17$ per $100), held 39h, exit: stop
+- LONG RECLAIM C TP3: 31 Dec 09:59 at 41.45 -> 02 Jan 00:38 at 38.56  -7.17% (-7.17$ per $100), held 39h, exit: stop
 ### LULU
 - LONG IN ZONE: 29 Oct 15:15 at 109.325 -> 30 Oct 19:14 at 107.13  -2.21% (-2.21$ per $100), held 28h, exit: stop
 - LONG IN ZONE: 02 Nov 15:24 at 109.195 -> 03 Nov 14:41 at 106.88  -2.32% (-2.32$ per $100), held 23h, exit: stop
@@ -3692,12 +3695,15 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 24 Nov 16:07 at 45.130001 -> 27 Nov 20:16 at 47.089998  +4.14% (+4.14$ per $100), held 3.2d, exit: target
 - LONG BUY SIGNAL: 30 Nov 14:37 at 47.049999 -> 07 Dec 15:53 at 46.099998  -2.22% (-2.22$ per $100), held 7.1d, exit: stop
 - LONG IN ZONE - WAIT: 10 Dec 20:18 at 40.790001 -> 24 Dec 16:49 at 43.57  +6.62% (+6.62$ per $100), held 13.9d, exit: target
+### LVS
+- LONG IN ZONE - WAIT: 17 Dec 20:00 at 35.555 -> 01 Jan 19:05 at 35.720001  +0.26% (+0.26$ per $100), held 15.0d, exit: time limit
 ### LYB
 - LONG BUY SIGNAL: 16 Oct 14:46 at 63.330002 -> 22 Oct 20:53 at 65.370003  +3.02% (+3.02$ per $100), held 6.3d, exit: target
 - LONG IN ZONE: 26 Oct 13:40 at 67.93 -> 29 Oct 14:22 at 65.945  -3.12% (-3.12$ per $100), held 3.0d, exit: stop
 - LONG IN ZONE: 30 Oct 18:26 at 67.779999 -> 02 Nov 18:11 at 66.404999  -2.23% (-2.23$ per $100), held 3.0d, exit: stop
 - LONG IN ZONE: 05 Nov 17:32 at 62.014999 -> 19 Nov 19:12 at 58.255001  -6.26% (-6.26$ per $100), held 14.1d, exit: stop
 - LONG IN ZONE - WAIT: 24 Nov 16:07 at 55.509998 -> 08 Dec 16:00 at 53.195  -4.37% (-4.37$ per $100), held 14.0d, exit: stop
+- LONG IN ZONE - WAIT: 17 Dec 20:00 at 46.880001 -> 01 Jan 19:05 at 47.43  +0.97% (+0.97$ per $100), held 15.0d, exit: time limit
 ### LYV
 - LONG BUY SIGNAL: 16 Oct 14:46 at 172.705 -> 16 Oct 18:59 at 169.09  -2.29% (-2.29$ per $100), held 4h, exit: stop
 - LONG IN ZONE: 19 Oct 15:09 at 172.5 -> 02 Nov 14:31 at 178.05499  +3.02% (+3.02$ per $100), held 14.0d, exit: time limit
@@ -3748,6 +3754,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE - WAIT: 04 Nov 16:16 at 74.959999 -> 05 Nov 16:29 at 71.029999  -5.44% (-5.44$ per $100), held 24h, exit: stop
 - LONG IN ZONE - WAIT: 06 Nov 19:36 at 58.174999 -> 24 Nov 16:07 at 55.330002  -5.09% (-5.09$ per $100), held 17.9d, exit: stop
 - LONG IN ZONE - WAIT: 27 Nov 20:16 at 60.369999 -> 16 Dec 14:59 at 58.91  -2.62% (-2.62$ per $100), held 18.8d, exit: time limit
+- LONG IN ZONE: 17 Dec 20:00 at 62.759998 -> 01 Jan 19:05 at 65.040001  +3.43% (+3.43$ per $100), held 15.0d, exit: time limit
 ### MCO
 - LONG BUY SIGNAL: 16 Oct 14:46 at 487.10001 -> 30 Oct 14:18 at 491.87  +0.78% (+0.78$ per $100), held 14.0d, exit: time limit
 - LONG IN ZONE - WAIT: 02 Nov 14:31 at 493.91 -> 04 Nov 15:21 at 518.26166  +4.73% (+4.73$ per $100), held 2.0d, exit: target
@@ -3776,6 +3783,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE - WAIT: 29 Oct 19:07 at 628.60999 -> 12 Nov 19:27 at 622.70001  -1.14% (-1.14$ per $100), held 14.0d, exit: time limit
 - LONG BUY SIGNAL: 16 Nov 15:57 at 630.82001 -> 19 Nov 19:12 at 599.29999  -5.20% (-5.20$ per $100), held 3.1d, exit: stop
 - LONG IN ZONE: 27 Nov 20:16 at 628.96002 -> 08 Dec 16:00 at 655.56  +4.03% (+4.03$ per $100), held 10.8d, exit: target
+- LONG BUY SIGNAL: 18 Dec 15:28 at 715.28003 -> 01 Jan 19:05 at 703.13  -1.90% (-1.90$ per $100), held 14.2d, exit: time limit
 ### MGM
 - LONG IN ZONE - WAIT: 03 Nov 14:42 at 31.35 -> 12 Nov 16:38 at 33.342499  +6.16% (+6.16$ per $100), held 9.1d, exit: target
 - LONG IN ZONE - WAIT: 17 Nov 17:08 at 33.34 -> 27 Nov 20:16 at 34.901249  +4.48% (+4.48$ per $100), held 10.1d, exit: target
@@ -3843,6 +3851,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG RECLAIM C TP2: 25 Dec 01:53 at 0.2052 -> 28 Dec 11:58 at 0.179  -12.97% (-12.97$ per $100), held 3.4d, exit: stop
 - LONG RECLAIM C TP3: 25 Dec 01:53 at 0.2052 -> 28 Dec 11:58 at 0.179  -12.97% (-12.97$ per $100), held 3.4d, exit: stop
 - LONG BUY SIGNAL: 29 Dec 12:46 at 0.1848 -> 31 Dec 17:49 at 0.1774  -4.20% (-4.20$ per $100), held 2.2d, exit: stop
+- LONG BUY SIGNAL: 01 Jan 19:05 at 0.1787 -> 02 Jan 00:38 at 0.1709  -4.56% (-4.56$ per $100), held 6h, exit: stop
 ### MO
 - LONG BUY SIGNAL: 16 Oct 14:46 at 74.5 -> 30 Oct 14:18 at 77.934998  +4.41% (+4.41$ per $100), held 14.0d, exit: time limit
 - LONG BUY SIGNAL: 03 Nov 14:42 at 75.919998 -> 17 Nov 17:07 at 78.315002  +2.95% (+2.95$ per $100), held 14.1d, exit: time limit
@@ -3889,6 +3898,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 18 Dec 23:30 at 1.5243 -> 19 Dec 08:30 at 1.5994667  +4.73% (+4.73$ per $100), held 9h, exit: target
 - LONG IN ZONE - WAIT: 20 Dec 22:52 at 1.698 -> 21 Dec 17:44 at 1.599  -6.03% (-6.03$ per $100), held 19h, exit: stop
 - LONG BUY SIGNAL: 23 Dec 03:41 at 1.5164 -> 29 Dec 20:30 at 1.459  -3.99% (-3.99$ per $100), held 6.7d, exit: stop
+- LONG IN ZONE - WAIT: 30 Dec 22:21 at 1.483 -> 02 Jan 00:38 at 1.3939  -6.21% (-6.21$ per $100), held 2.1d, exit: stop
 ### MOS
 - LONG IN ZONE: 04 Nov 17:54 at 20.530001 -> 06 Nov 15:36 at 22.526667  +9.53% (+9.53$ per $100), held 46h, exit: target
 - LONG IN ZONE - WAIT: 17 Nov 17:08 at 20.83 -> 19 Nov 19:12 at 19.635  -5.94% (-5.94$ per $100), held 2.1d, exit: stop
@@ -4102,6 +4112,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE - WAIT: 29 Oct 14:23 at 29.450001 -> 04 Nov 14:32 at 29.995001  +1.65% (+1.65$ per $100), held 6.0d, exit: target
 - LONG IN ZONE - WAIT: 06 Nov 17:17 at 26.665001 -> 19 Nov 19:12 at 25.645  -4.03% (-4.03$ per $100), held 13.1d, exit: stop
 - LONG IN ZONE: 07 Dec 15:53 at 26.620001 -> 16 Dec 14:59 at 25.4  -4.78% (-4.78$ per $100), held 9.0d, exit: stop
+- LONG IN ZONE - WAIT: 17 Dec 20:00 at 26.004999 -> 01 Jan 19:05 at 26.120001  +0.24% (+0.24$ per $100), held 15.0d, exit: time limit
 ### NXPI
 - LONG BUY SIGNAL: 16 Oct 14:46 at 232.09 -> 21 Oct 16:39 at 241.27667  +3.76% (+3.76$ per $100), held 5.1d, exit: target
 - LONG BUY SIGNAL: 22 Oct 17:22 at 240.355 -> 26 Oct 17:28 at 247.875  +2.93% (+2.93$ per $100), held 4.0d, exit: target
@@ -4300,6 +4311,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE - WAIT: 22 Dec 23:48 at 0.00324 -> 23 Dec 03:41 at 0.003114  -4.09% (-4.09$ per $100), held 4h, exit: stop
 - LONG BUY SIGNAL: 24 Dec 09:31 at 0.003334 -> 27 Dec 23:39 at 0.003174  -5.00% (-5.00$ per $100), held 3.6d, exit: stop
 - LONG BUY SIGNAL: 29 Dec 04:15 at 0.00323 -> 29 Dec 12:46 at 0.0033155  +2.45% (+2.45$ per $100), held 8h, exit: target
+- LONG BUY SIGNAL: 30 Dec 16:29 at 0.003509 -> 02 Jan 00:38 at 0.003332  -5.24% (-5.24$ per $100), held 2.3d, exit: stop
 ### PEP
 - LONG IN ZONE: 21 Oct 16:40 at 134.99001 -> 27 Oct 17:29 at 132.89999  -1.75% (-1.75$ per $100), held 6.1d, exit: stop
 - LONG IN ZONE: 30 Oct 14:19 at 136.49519 -> 04 Nov 16:15 at 141.54375  +3.50% (+3.50$ per $100), held 5.1d, exit: target
@@ -4342,6 +4354,13 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE - WAIT: 21 Dec 17:45 at 3.864e-06 -> 22 Dec 23:48 at 3.9623333e-06  +2.34% (+2.34$ per $100), held 30h, exit: target
 - LONG IN ZONE - WAIT: 27 Dec 01:56 at 3.832e-06 -> 27 Dec 23:39 at 3.737e-06  -2.68% (-2.68$ per $100), held 22h, exit: stop
 - LONG BUY SIGNAL: 29 Dec 20:31 at 3.741e-06 -> 30 Dec 08:31 at 3.8321667e-06  +2.24% (+2.24$ per $100), held 12h, exit: target
+- LONG RECLAIM B TP1: 30 Dec 08:31 at 3.848e-06 -> 01 Jan 19:05 at 3.66e-06  -5.09% (-5.09$ per $100), held 2.4d, exit: stop
+- LONG RECLAIM B TP2: 30 Dec 08:31 at 3.848e-06 -> 01 Jan 19:05 at 3.66e-06  -5.09% (-5.09$ per $100), held 2.4d, exit: stop
+- LONG RECLAIM B TP3: 30 Dec 08:31 at 3.848e-06 -> 01 Jan 19:05 at 3.66e-06  -5.09% (-5.09$ per $100), held 2.4d, exit: stop
+- LONG RECLAIM C TP1: 30 Dec 08:31 at 3.848e-06 -> 01 Jan 19:05 at 3.66e-06  -5.09% (-5.09$ per $100), held 2.4d, exit: stop
+- LONG RECLAIM C TP2: 30 Dec 08:31 at 3.848e-06 -> 01 Jan 19:05 at 3.66e-06  -5.09% (-5.09$ per $100), held 2.4d, exit: stop
+- LONG RECLAIM C TP3: 30 Dec 08:31 at 3.848e-06 -> 01 Jan 19:05 at 3.66e-06  -5.09% (-5.09$ per $100), held 2.4d, exit: stop
+- LONG BUY SIGNAL: 01 Jan 19:05 at 3.66e-06 -> 02 Jan 00:38 at 3.449e-06  -5.97% (-5.97$ per $100), held 6h, exit: stop
 ### PFE
 - LONG BUY SIGNAL: 20 Oct 15:04 at 30.076 -> 03 Nov 14:41 at 30.92  +2.61% (+2.61$ per $100), held 14.0d, exit: time limit
 - LONG IN ZONE - WAIT: 19 Nov 19:13 at 27.575001 -> 03 Dec 19:59 at 28.225  +2.16% (+2.16$ per $100), held 14.0d, exit: time limit
@@ -4436,6 +4455,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 13 Nov 14:42 at 231.17 -> 19 Nov 19:12 at 217.88  -5.95% (-5.95$ per $100), held 6.2d, exit: stop
 - LONG IN ZONE - WAIT: 27 Nov 20:16 at 222.7 -> 03 Dec 19:59 at 214.05  -4.08% (-4.08$ per $100), held 6.0d, exit: stop
 - LONG BUY SIGNAL: 07 Dec 15:53 at 212.35001 -> 08 Dec 16:00 at 207.845  -2.32% (-2.32$ per $100), held 24h, exit: stop
+- LONG IN ZONE: 18 Dec 15:28 at 198.17 -> 01 Jan 19:05 at 199.64999  +0.55% (+0.55$ per $100), held 14.2d, exit: time limit
 ### PNR
 - LONG IN ZONE: 02 Nov 16:25 at 70.169998 -> 06 Nov 14:56 at 68.779999  -2.18% (-2.18$ per $100), held 3.9d, exit: stop
 - LONG BUY SIGNAL: 24 Nov 16:07 at 70.389999 -> 25 Nov 19:16 at 72.705002  +3.09% (+3.09$ per $100), held 27h, exit: target
@@ -4497,6 +4517,15 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 19 Dec 14:34 at 0.06032 -> 20 Dec 15:51 at 0.05908  -2.26% (-2.26$ per $100), held 25h, exit: stop
 - LONG BUY SIGNAL: 23 Dec 10:57 at 0.05676 -> 27 Dec 23:39 at 0.05558  -2.28% (-2.28$ per $100), held 4.5d, exit: stop
 - LONG BUY SIGNAL: 29 Dec 04:15 at 0.0562 -> 29 Dec 12:46 at 0.05523  -1.93% (-1.93$ per $100), held 8h, exit: stop
+- LONG RECLAIM A TP1: 31 Dec 02:52 at 0.05779 -> 02 Jan 00:38 at 0.05207  -10.10% (-10.10$ per $100), held 46h, exit: stop
+- LONG RECLAIM A TP2: 31 Dec 02:52 at 0.05779 -> 02 Jan 00:38 at 0.05207  -10.10% (-10.10$ per $100), held 46h, exit: stop
+- LONG RECLAIM A TP3: 31 Dec 02:52 at 0.05779 -> 02 Jan 00:38 at 0.05207  -10.10% (-10.10$ per $100), held 46h, exit: stop
+- LONG RECLAIM B TP1: 31 Dec 02:52 at 0.05779 -> 02 Jan 00:38 at 0.05207  -10.10% (-10.10$ per $100), held 46h, exit: stop
+- LONG RECLAIM B TP2: 31 Dec 02:52 at 0.05779 -> 02 Jan 00:38 at 0.05207  -10.10% (-10.10$ per $100), held 46h, exit: stop
+- LONG RECLAIM B TP3: 31 Dec 02:52 at 0.05779 -> 02 Jan 00:38 at 0.05207  -10.10% (-10.10$ per $100), held 46h, exit: stop
+- LONG RECLAIM C TP1: 31 Dec 02:52 at 0.05779 -> 02 Jan 00:38 at 0.05207  -10.10% (-10.10$ per $100), held 46h, exit: stop
+- LONG RECLAIM C TP2: 31 Dec 02:52 at 0.05779 -> 02 Jan 00:38 at 0.05207  -10.10% (-10.10$ per $100), held 46h, exit: stop
+- LONG RECLAIM C TP3: 31 Dec 02:52 at 0.05779 -> 02 Jan 00:38 at 0.05207  -10.10% (-10.10$ per $100), held 46h, exit: stop
 - LONG BUY SIGNAL: 31 Dec 09:59 at 0.05714 -> 31 Dec 17:49 at 0.05529  -3.44% (-3.44$ per $100), held 8h, exit: stop
 ### PPG
 - LONG BUY SIGNAL: 16 Oct 14:46 at 109.58 -> 22 Oct 15:54 at 111.64333  +1.68% (+1.68$ per $100), held 6.0d, exit: target
@@ -4571,6 +4600,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG CROSS C TP3: 18 Dec 08:50 at 0.002602 -> 25 Dec 01:53 at 0.00317575  +21.85% (+21.85$ per $100), held 6.7d, exit: target
 - LONG IN ZONE - WAIT: 21 Dec 23:50 at 0.0026 -> 22 Dec 19:03 at 0.002496  -4.20% (-4.20$ per $100), held 19h, exit: stop
 - LONG BUY SIGNAL: 23 Dec 22:18 at 0.002779 -> 31 Dec 02:52 at 0.00356  +27.90% (+27.90$ per $100), held 7.2d, exit: target
+- LONG IN ZONE - WAIT: 01 Jan 11:42 at 0.003698 -> 02 Jan 00:38 at 0.003498  -5.61% (-5.61$ per $100), held 13h, exit: stop
 ### PWR
 - LONG IN ZONE: 29 Oct 14:23 at 643.2746 -> 30 Oct 15:54 at 623.875  -3.22% (-3.22$ per $100), held 26h, exit: stop
 - LONG IN ZONE - WAIT: 03 Nov 14:42 at 644.98999 -> 04 Nov 14:32 at 595.64502  -7.85% (-7.85$ per $100), held 24h, exit: stop
@@ -4596,6 +4626,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 21 Dec 07:57 at 0.04242 -> 21 Dec 17:44 at 0.04053  -4.66% (-4.66$ per $100), held 10h, exit: stop
 - LONG BUY SIGNAL: 22 Dec 23:48 at 0.04169 -> 27 Dec 23:39 at 0.03884  -7.04% (-7.04$ per $100), held 5.0d, exit: stop
 - LONG BUY SIGNAL: 30 Dec 16:29 at 0.03883 -> 31 Dec 02:52 at 0.040128  +3.14% (+3.14$ per $100), held 10h, exit: target
+- LONG BUY SIGNAL: 01 Jan 11:42 at 0.04003 -> 02 Jan 00:38 at 0.03679  -8.29% (-8.29$ per $100), held 13h, exit: stop
 ### Q
 - LONG IN ZONE - WAIT: 22 Oct 14:48 at 113.3572 -> 22 Oct 20:53 at 109.07  -3.98% (-3.98$ per $100), held 6h, exit: stop
 - LONG IN ZONE - WAIT: 27 Oct 10:36 at 0.064929 -> 31 Oct 04:33 at 0.029692  -54.47% (-54.47$ per $100), held 3.7d, exit: stop
@@ -4635,6 +4666,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE: 22 Dec 11:57 at 116.68 -> 22 Dec 23:48 at 123.41667  +5.57% (+5.57$ per $100), held 12h, exit: target
 - LONG IN ZONE: 27 Dec 23:40 at 116.23 -> 28 Dec 11:58 at 114.1  -2.03% (-2.03$ per $100), held 12h, exit: stop
 - LONG IN ZONE: 29 Dec 20:31 at 113.35 -> 30 Dec 08:31 at 115.245  +1.47% (+1.47$ per $100), held 12h, exit: target
+- LONG IN ZONE: 31 Dec 22:52 at 115.45 -> 01 Jan 19:05 at 120.10667  +3.83% (+3.83$ per $100), held 20h, exit: target
 ### RAIN
 - LONG IN ZONE: 21 Nov 19:42 at 0.003717 -> 22 Nov 20:50 at 0.003221  -13.54% (-13.54$ per $100), held 25h, exit: stop
 - LONG IN ZONE: 29 Nov 16:19 at 0.003449 -> 29 Nov 22:45 at 0.003107  -10.12% (-10.12$ per $100), held 6h, exit: stop
@@ -4707,6 +4739,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG RECLAIM C TP3: 17 Dec 20:00 at 1.062 -> 24 Dec 21:41 at 1.042  -2.08% (-2.08$ per $100), held 7.1d, exit: time limit
 - LONG BUY SIGNAL: 24 Dec 16:50 at 1.074 -> 24 Dec 21:41 at 1.042  -3.18% (-3.18$ per $100), held 5h, exit: stop
 - LONG IN ZONE: 26 Dec 01:12 at 1.052 -> 26 Dec 14:18 at 1.025  -2.77% (-2.77$ per $100), held 13h, exit: stop
+- LONG IN ZONE - WAIT: 29 Dec 20:31 at 0.978 -> 02 Jan 00:38 at 0.947  -3.37% (-3.37$ per $100), held 3.2d, exit: stop
 ### RF
 - LONG IN ZONE: 16 Oct 14:46 at 27.965 -> 16 Oct 17:38 at 27.41  -2.18% (-2.18$ per $100), held 3h, exit: stop
 - LONG BUY SIGNAL: 19 Oct 17:17 at 27.225 -> 21 Oct 15:36 at 27.968  +2.53% (+2.53$ per $100), held 46h, exit: target
@@ -4749,9 +4782,11 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE - WAIT: 27 Nov 20:16 at 394.25 -> 16 Dec 14:59 at 371.02499  -6.09% (-6.09$ per $100), held 18.8d, exit: stop
 ### ROL
 - LONG IN ZONE - WAIT: 03 Dec 20:00 at 36.810001 -> 16 Dec 14:59 at 35.939999  -2.56% (-2.56$ per $100), held 12.8d, exit: stop
+- LONG IN ZONE - WAIT: 17 Dec 20:00 at 36.52 -> 01 Jan 19:05 at 38.299999  +4.67% (+4.67$ per $100), held 15.0d, exit: time limit
 ### ROP
 - LONG IN ZONE: 16 Oct 14:46 at 387.70001 -> 22 Oct 14:47 at 408.015  +5.04% (+5.04$ per $100), held 6.0d, exit: target
 - LONG BUY SIGNAL: 27 Oct 13:55 at 432.26001 -> 30 Oct 14:18 at 453.29749  +4.67% (+4.67$ per $100), held 3.0d, exit: target
+- LONG IN ZONE - WAIT: 18 Dec 15:28 at 453.60501 -> 01 Jan 19:05 at 452.35999  -0.47% (-0.47$ per $100), held 14.2d, exit: time limit
 ### ROST
 - LONG BUY SIGNAL: 16 Oct 15:15 at 237.95 -> 30 Oct 14:18 at 230.495  -3.33% (-3.33$ per $100), held 14.0d, exit: time limit
 - LONG IN ZONE: 02 Nov 14:31 at 229.64 -> 04 Nov 14:32 at 240.36  +4.47% (+4.47$ per $100), held 2.0d, exit: target
@@ -4812,6 +4847,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 24 Dec 09:31 at 0.03081 -> 24 Dec 16:49 at 0.03114  +0.87% (+0.87$ per $100), held 7h, exit: target
 - LONG IN ZONE: 26 Dec 14:18 at 0.03044 -> 27 Dec 23:39 at 0.02949  -3.32% (-3.32$ per $100), held 33h, exit: stop
 - LONG BUY SIGNAL: 29 Dec 04:15 at 0.02961 -> 31 Dec 02:52 at 0.030235  +1.91% (+1.91$ per $100), held 47h, exit: target
+- LONG IN ZONE: 01 Jan 03:26 at 0.03009 -> 02 Jan 00:38 at 0.02847  -5.58% (-5.58$ per $100), held 21h, exit: stop
 ### SENT
 - LONG BUY SIGNAL: 13 Dec 07:53 at 0.02648 -> 14 Dec 10:57 at 0.02396  -9.72% (-9.72$ per $100), held 27h, exit: stop
 - LONG IN ZONE: 18 Dec 08:50 at 0.02716 -> 20 Dec 10:39 at 0.02568  -5.65% (-5.65$ per $100), held 2.1d, exit: stop
@@ -4855,6 +4891,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG RECLAIM B TP1: 24 Dec 09:31 at 3.232e-06 -> 28 Dec 11:58 at 3.045e-06  -5.99% (-5.99$ per $100), held 4.1d, exit: stop
 - LONG RECLAIM B TP2: 24 Dec 09:31 at 3.232e-06 -> 28 Dec 11:58 at 3.045e-06  -5.99% (-5.99$ per $100), held 4.1d, exit: stop
 - LONG RECLAIM B TP3: 24 Dec 09:31 at 3.232e-06 -> 28 Dec 11:58 at 3.045e-06  -5.99% (-5.99$ per $100), held 4.1d, exit: stop
+- LONG BUY SIGNAL: 01 Jan 19:05 at 3.016e-06 -> 02 Jan 00:38 at 2.896e-06  -4.18% (-4.18$ per $100), held 6h, exit: stop
 ### SHW
 - LONG BUY SIGNAL: 16 Oct 15:15 at 338.98999 -> 28 Oct 14:03 at 320.07501  -5.78% (-5.78$ per $100), held 12.0d, exit: stop
 - LONG IN ZONE - WAIT: 29 Oct 15:15 at 328.06 -> 02 Nov 14:31 at 340.623  +3.63% (+3.63$ per $100), held 4.0d, exit: target
@@ -4969,6 +5006,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG RECLAIM C TP2: 17 Dec 23:31 at 56.45 -> 25 Dec 01:53 at 61.47  +8.69% (+8.69$ per $100), held 7.1d, exit: time limit
 - LONG RECLAIM C TP3: 17 Dec 23:31 at 56.45 -> 25 Dec 01:53 at 61.47  +8.69% (+8.69$ per $100), held 7.1d, exit: time limit
 - LONG BUY SIGNAL: 19 Dec 08:30 at 60.4 -> 21 Dec 17:44 at 57.29  -5.35% (-5.35$ per $100), held 2.4d, exit: stop
+- LONG BUY SIGNAL: 23 Dec 10:57 at 58.86 -> 02 Jan 00:38 at 57.51  -2.49% (-2.49$ per $100), held 9.6d, exit: stop
 ### SOLV
 - LONG IN ZONE - WAIT: 27 Oct 16:04 at 83.275002 -> 30 Oct 19:53 at 80.875  -3.08% (-3.08$ per $100), held 3.2d, exit: stop
 - LONG IN ZONE: 04 Nov 15:22 at 88.809998 -> 05 Nov 17:31 at 86.754997  -2.51% (-2.51$ per $100), held 26h, exit: stop
@@ -4987,6 +5025,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE: 21 Oct 16:09 at 446.01001 -> 29 Oct 18:17 at 458.77684  +2.66% (+2.66$ per $100), held 8.1d, exit: target
 - LONG BUY SIGNAL: 02 Nov 15:24 at 474.78 -> 16 Nov 15:57 at 471.29001  -0.94% (-0.94$ per $100), held 14.0d, exit: time limit
 - LONG IN ZONE - WAIT: 24 Nov 16:07 at 458.56 -> 07 Dec 15:53 at 472.00804  +2.73% (+2.73$ per $100), held 13.0d, exit: target
+- LONG IN ZONE: 17 Dec 20:00 at 453.185 -> 01 Jan 19:05 at 466.76001  +2.80% (+2.80$ per $100), held 15.0d, exit: time limit
 ### SPX
 - LONG IN ZONE - WAIT: 16 Oct 00:37 at 0.3459 -> 17 Oct 21:04 at 0.3696  +6.65% (+6.65$ per $100), held 44h, exit: target
 - LONG IN ZONE - WAIT: 18 Oct 21:11 at 0.3474 -> 20 Oct 17:12 at 0.3696  +6.19% (+6.19$ per $100), held 44h, exit: target
@@ -5112,6 +5151,16 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 24 Dec 16:50 at 0.591 -> 24 Dec 21:41 at 0.574  -3.08% (-3.08$ per $100), held 5h, exit: stop
 - LONG IN ZONE - WAIT: 26 Dec 07:18 at 0.576 -> 27 Dec 01:56 at 0.5659  -1.95% (-1.95$ per $100), held 19h, exit: stop
 - LONG IN ZONE - WAIT: 28 Dec 03:20 at 0.5576 -> 28 Dec 11:58 at 0.5465  -2.19% (-2.19$ per $100), held 9h, exit: stop
+- LONG IN ZONE - WAIT: 01 Jan 11:42 at 0.56 -> 02 Jan 00:38 at 0.5281  -5.90% (-5.90$ per $100), held 13h, exit: stop
+- LONG RECLAIM A TP1: 01 Jan 19:05 at 0.5592 -> 02 Jan 00:38 at 0.5281  -5.76% (-5.76$ per $100), held 6h, exit: stop
+- LONG RECLAIM A TP2: 01 Jan 19:05 at 0.5592 -> 02 Jan 00:38 at 0.5281  -5.76% (-5.76$ per $100), held 6h, exit: stop
+- LONG RECLAIM A TP3: 01 Jan 19:05 at 0.5592 -> 02 Jan 00:38 at 0.5281  -5.76% (-5.76$ per $100), held 6h, exit: stop
+- LONG RECLAIM B TP1: 01 Jan 19:05 at 0.5592 -> 02 Jan 00:38 at 0.5281  -5.76% (-5.76$ per $100), held 6h, exit: stop
+- LONG RECLAIM B TP2: 01 Jan 19:05 at 0.5592 -> 02 Jan 00:38 at 0.5281  -5.76% (-5.76$ per $100), held 6h, exit: stop
+- LONG RECLAIM B TP3: 01 Jan 19:05 at 0.5592 -> 02 Jan 00:38 at 0.5281  -5.76% (-5.76$ per $100), held 6h, exit: stop
+- LONG RECLAIM C TP1: 01 Jan 19:05 at 0.5592 -> 02 Jan 00:38 at 0.5281  -5.76% (-5.76$ per $100), held 6h, exit: stop
+- LONG RECLAIM C TP2: 01 Jan 19:05 at 0.5592 -> 02 Jan 00:38 at 0.5281  -5.76% (-5.76$ per $100), held 6h, exit: stop
+- LONG RECLAIM C TP3: 01 Jan 19:05 at 0.5592 -> 02 Jan 00:38 at 0.5281  -5.76% (-5.76$ per $100), held 6h, exit: stop
 ### SUN
 - LONG IN ZONE: 29 Oct 22:22 at 0.016729 -> 29 Oct 23:28 at 0.0169456  +1.09% (+1.09$ per $100), held 1h, exit: target
 - LONG IN ZONE - WAIT: 31 Oct 01:55 at 0.016025 -> 31 Oct 13:16 at 0.015749  -1.92% (-1.92$ per $100), held 11h, exit: stop
@@ -5200,6 +5249,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG CROSS C TP3: 26 Dec 14:18 at 179.38 -> 30 Dec 08:31 at 163.88  -8.84% (-8.84$ per $100), held 3.8d, exit: stop
 - LONG IN ZONE - WAIT: 27 Dec 19:58 at 187.55 -> 27 Dec 23:39 at 181.12  -3.63% (-3.63$ per $100), held 4h, exit: stop
 - LONG BUY SIGNAL: 30 Dec 01:31 at 181.87 -> 30 Dec 08:31 at 163.88  -10.09% (-10.09$ per $100), held 7h, exit: stop
+- LONG BUY SIGNAL: 31 Dec 17:49 at 155.9 -> 02 Jan 00:38 at 144.32  -7.63% (-7.63$ per $100), held 31h, exit: stop
 ### TDG
 - LONG IN ZONE: 29 Oct 15:15 at 1183.89 -> 30 Oct 14:18 at 1163.85  -1.89% (-1.89$ per $100), held 23h, exit: stop
 - LONG IN ZONE: 02 Nov 19:45 at 1212.355 -> 05 Nov 17:31 at 1188.11  -2.20% (-2.20$ per $100), held 2.9d, exit: stop
@@ -5240,6 +5290,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 05 Nov 16:29 at 50.415001 -> 19 Nov 19:12 at 46.740002  -7.49% (-7.49$ per $100), held 14.1d, exit: stop
 - LONG IN ZONE: 27 Nov 20:16 at 48.5 -> 02 Dec 18:35 at 47.550098  -2.16% (-2.16$ per $100), held 4.9d, exit: stop
 - LONG IN ZONE - WAIT: 04 Dec 19:09 at 46.035 -> 10 Dec 20:18 at 43.134998  -6.50% (-6.50$ per $100), held 6.0d, exit: stop
+- LONG IN ZONE - WAIT: 18 Dec 15:28 at 42.150002 -> 01 Jan 19:05 at 41.759998  -1.13% (-1.13$ per $100), held 14.2d, exit: time limit
 ### TGT
 - LONG IN ZONE: 16 Oct 14:46 at 158.84 -> 16 Oct 15:47 at 156.36  -1.76% (-1.76$ per $100), held 1h, exit: stop
 - LONG IN ZONE: 26 Oct 18:47 at 147.63 -> 02 Nov 14:31 at 153.755  +3.95% (+3.95$ per $100), held 6.8d, exit: target
@@ -5315,6 +5366,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE - WAIT: 16 Dec 03:52 at 0.794 -> 20 Dec 22:52 at 0.739  -7.13% (-7.13$ per $100), held 4.8d, exit: stop
 - LONG IN ZONE - WAIT: 22 Dec 11:57 at 0.716 -> 22 Dec 23:48 at 0.73525  +2.49% (+2.49$ per $100), held 12h, exit: target
 - LONG BUY SIGNAL: 24 Dec 16:50 at 0.774 -> 24 Dec 21:41 at 0.755  -2.65% (-2.65$ per $100), held 5h, exit: stop
+- LONG IN ZONE - WAIT: 26 Dec 18:57 at 0.75 -> 02 Jan 00:38 at 0.697  -7.27% (-7.27$ per $100), held 6.2d, exit: stop
 ### TRX
 - LONG BUY SIGNAL: 16 Oct 00:37 at 0.3323 -> 16 Oct 12:23 at 0.33599  +0.91% (+0.91$ per $100), held 12h, exit: target
 - LONG IN ZONE: 17 Oct 15:34 at 0.3364 -> 21 Oct 11:15 at 0.3304  -1.98% (-1.98$ per $100), held 3.8d, exit: stop
@@ -5330,6 +5382,15 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG RECLAIM C TP2: 12 Dec 18:55 at 0.2724 -> 19 Dec 21:45 at 0.2833  +3.80% (+3.80$ per $100), held 7.1d, exit: time limit
 - LONG RECLAIM C TP3: 12 Dec 18:55 at 0.2724 -> 19 Dec 21:45 at 0.2833  +3.80% (+3.80$ per $100), held 7.1d, exit: time limit
 - LONG IN ZONE: 27 Dec 23:40 at 0.2865 -> 30 Dec 22:21 at 0.2871  +0.01% (+0.01$ per $100), held 2.9d, exit: target
+- LONG CROSS A TP1: 31 Dec 17:49 at 0.2866 -> 02 Jan 07:10 at 0.2827  -1.56% (-1.56$ per $100), held 37h, exit: stop
+- LONG CROSS A TP2: 31 Dec 17:49 at 0.2866 -> 02 Jan 07:10 at 0.2827  -1.56% (-1.56$ per $100), held 37h, exit: stop
+- LONG CROSS A TP3: 31 Dec 17:49 at 0.2866 -> 02 Jan 07:10 at 0.2827  -1.56% (-1.56$ per $100), held 37h, exit: stop
+- LONG CROSS B TP1: 31 Dec 17:49 at 0.2866 -> 02 Jan 07:10 at 0.2827  -1.56% (-1.56$ per $100), held 37h, exit: stop
+- LONG CROSS B TP2: 31 Dec 17:49 at 0.2866 -> 02 Jan 07:10 at 0.2827  -1.56% (-1.56$ per $100), held 37h, exit: stop
+- LONG CROSS B TP3: 31 Dec 17:49 at 0.2866 -> 02 Jan 07:10 at 0.2827  -1.56% (-1.56$ per $100), held 37h, exit: stop
+- LONG CROSS C TP1: 31 Dec 17:49 at 0.2866 -> 02 Jan 07:10 at 0.2827  -1.56% (-1.56$ per $100), held 37h, exit: stop
+- LONG CROSS C TP2: 31 Dec 17:49 at 0.2866 -> 02 Jan 07:10 at 0.2827  -1.56% (-1.56$ per $100), held 37h, exit: stop
+- LONG CROSS C TP3: 31 Dec 17:49 at 0.2866 -> 02 Jan 07:10 at 0.2827  -1.56% (-1.56$ per $100), held 37h, exit: stop
 ### TSCO
 - LONG IN ZONE - WAIT: 21 Oct 20:18 at 32.244999 -> 22 Oct 14:47 at 30.32  -6.17% (-6.17$ per $100), held 18h, exit: stop
 - LONG BUY SIGNAL: 26 Oct 16:15 at 32.860001 -> 04 Nov 14:32 at 35.965  +9.25% (+9.25$ per $100), held 8.9d, exit: target
@@ -5526,6 +5587,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE - WAIT: 05 Nov 19:45 at 0.5746 -> 05 Nov 23:18 at 0.5556  -3.51% (-3.51$ per $100), held 4h, exit: stop
 - LONG IN ZONE - WAIT: 07 Nov 00:38 at 0.5692 -> 07 Nov 21:21 at 0.5611  -1.62% (-1.62$ per $100), held 21h, exit: stop
 - LONG IN ZONE: 24 Dec 16:50 at 0.3366 -> 24 Dec 21:41 at 0.3223  -4.45% (-4.45$ per $100), held 5h, exit: stop
+- LONG IN ZONE - WAIT: 01 Jan 03:26 at 0.2831 -> 02 Jan 00:38 at 0.2671  -5.85% (-5.85$ per $100), held 21h, exit: stop
 ### VLO
 - LONG IN ZONE: 17 Dec 15:42 at 342.07501 -> 22 Dec 19:03 at 363.28499  +6.00% (+6.00$ per $100), held 5.1d, exit: target
 ### VLTO
@@ -5666,6 +5728,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG BUY SIGNAL: 05 Nov 14:34 at 89.305397 -> 05 Nov 17:31 at 84.839996  -5.20% (-5.20$ per $100), held 3h, exit: stop
 - LONG IN ZONE - WAIT: 17 Nov 17:08 at 83.080002 -> 19 Nov 19:12 at 80.438499  -3.38% (-3.38$ per $100), held 2.1d, exit: stop
 - LONG IN ZONE - WAIT: 02 Dec 18:35 at 82.639999 -> 03 Dec 19:59 at 80.860001  -2.35% (-2.35$ per $100), held 25h, exit: stop
+- LONG IN ZONE: 18 Dec 15:28 at 78.199997 -> 01 Jan 19:05 at 78.059998  -0.38% (-0.38$ per $100), held 14.2d, exit: time limit
 ### WLD
 - LONG BUY SIGNAL: 16 Oct 15:15 at 0.5305 -> 16 Oct 17:10 at 0.5119  -3.71% (-3.71$ per $100), held 2h, exit: stop
 - LONG RECLAIM A TP1: 16 Oct 16:13 at 0.5191 -> 18 Oct 20:57 at 0.4613  -11.33% (-11.33$ per $100), held 2.2d, exit: stop
@@ -5699,6 +5762,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE - WAIT: 20 Dec 04:56 at 0.2551 -> 20 Dec 15:51 at 0.2471  -3.34% (-3.34$ per $100), held 11h, exit: stop
 - LONG BUY SIGNAL: 24 Dec 02:47 at 0.2558 -> 27 Dec 23:39 at 0.2472  -3.56% (-3.56$ per $100), held 3.9d, exit: stop
 - LONG IN ZONE - WAIT: 30 Dec 22:21 at 0.2535 -> 31 Dec 17:49 at 0.2233  -12.11% (-12.11$ per $100), held 20h, exit: stop
+- LONG BUY SIGNAL: 01 Jan 19:05 at 0.2292 -> 02 Jan 00:38 at 0.2152  -6.31% (-6.31$ per $100), held 6h, exit: stop
 ### WLFI
 - LONG IN ZONE: 18 Oct 01:10 at 0.05698 -> 19 Oct 03:45 at 0.057454  +0.63% (+0.63$ per $100), held 27h, exit: target
 - LONG CROSS C TP1: 18 Oct 13:09 at 0.05699 -> 19 Oct 15:09 at 0.05478  -4.08% (-4.08$ per $100), held 26h, exit: stop
@@ -5915,6 +5979,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG IN ZONE - WAIT: 03 Nov 15:24 at 324.19 -> 03 Nov 17:54 at 336.80667  +3.69% (+3.69$ per $100), held 2h, exit: target
 - LONG BUY SIGNAL: 05 Nov 15:28 at 324.57999 -> 19 Nov 19:12 at 317.03  -2.53% (-2.53$ per $100), held 14.2d, exit: time limit
 - LONG BUY SIGNAL: 24 Nov 16:07 at 312.44 -> 27 Nov 20:16 at 323.64999  +3.39% (+3.39$ per $100), held 3.2d, exit: target
+- LONG IN ZONE: 17 Dec 20:00 at 322.935 -> 01 Jan 19:05 at 323.29999  -0.09% (-0.09$ per $100), held 15.0d, exit: time limit
 ### ZEC
 - LONG IN ZONE - WAIT: 16 Oct 06:25 at 1228.73 -> 16 Oct 17:10 at 1179  -4.25% (-4.25$ per $100), held 11h, exit: stop
 - LONG IN ZONE - WAIT: 17 Oct 18:04 at 1113.57 -> 18 Oct 20:40 at 1054.57  -5.50% (-5.50$ per $100), held 27h, exit: stop
@@ -5955,6 +6020,7 @@ MNT: 35 trades, 6% won, avg -6.85%, total -240$, avg hold 2.3d
 - LONG CROSS C TP3: 23 Dec 03:41 at 716 -> 30 Dec 08:31 at 949.5  +32.41% (+32.41$ per $100), held 7.2d, exit: time limit
 - LONG BUY SIGNAL: 24 Dec 09:31 at 731.46 -> 25 Dec 01:53 at 782.93  +6.84% (+6.84$ per $100), held 16h, exit: target
 - LONG IN ZONE - WAIT: 28 Dec 03:20 at 787.5 -> 29 Dec 04:15 at 814.89  +3.28% (+3.28$ per $100), held 25h, exit: target
+- LONG IN ZONE - WAIT: 02 Jan 00:39 at 988.85 -> 02 Jan 07:10 at 899.09  -9.28% (-9.28$ per $100), held 6h, exit: stop
 ### ZRO
 - LONG IN ZONE - WAIT: 16 Oct 01:10 at 2.1003 -> 16 Oct 18:07 at 2.002  -4.88% (-4.88$ per $100), held 17h, exit: stop
 - LONG BUY SIGNAL: 18 Oct 05:14 at 1.8944 -> 18 Oct 08:48 at 1.8358  -3.29% (-3.29$ per $100), held 4h, exit: stop
